@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Help! What course to take?!</title>
+  <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+  <style>
+    :root {
+      --bg: #0B1220;
+      --surface: #161B22;
+      --surface-2: #1f2630;
+      --border: #30363d;
+      --text: #E6EDF3;
+      --muted: #8b949e;
+      --accent: #F2A900;
+      --accent-strong: #d99600;
+      --indigo: #6366f1;
+      --amber: #F2A900;
+      --emerald: #10b981;
+      --violet: #a855f7;
+      --teal: #14b8a6;
+      --danger: #ef4444;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 28px 20px 44px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-logo {
+      font-size: 2.4rem;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .brand p {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--amber);
+    }
+    .status-dot.ok { background: var(--emerald); box-shadow: 0 0 8px rgba(16, 185, 129, 0.7); }
+    .status-dot.err { background: var(--danger); box-shadow: 0 0 8px rgba(239, 68, 68, 0.7); }
+
+    .btn-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.85rem;
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .btn-link:hover { border-color: var(--accent); background: var(--surface-2); }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+    }
+
+    .query-card { margin-bottom: 22px; }
+
+    label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 92px;
+      resize: vertical;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font: inherit;
+      font-size: 0.98rem;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    textarea:focus { border-color: var(--accent); }
+
+    .chips-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 16px;
+    }
+
+    .chip {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: rgba(242, 169, 0, 0.12);
+    }
+
+    .controls-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px;
+      align-items: end;
+    }
+
+    select {
+      width: 100%;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font: inherit;
+      font-size: 0.92rem;
+      outline: none;
+    }
+    select:focus { border-color: var(--accent); }
+
+    .ask-btn {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border: none;
+      border-radius: 10px;
+      font: inherit;
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: #0B1220;
+      background: var(--accent);
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+    .ask-btn:hover:not(:disabled) { opacity: 0.93; }
+    .ask-btn:active:not(:disabled) { transform: translateY(1px); }
+    .ask-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+    .spinner {
+      width: 16px;
+      height: 16px;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      display: none;
+    }
+    .ask-btn.loading .spinner { display: inline-block; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .error-banner {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: rgba(239, 68, 68, 0.12);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      color: #fecaca;
+      font-size: 0.9rem;
+    }
+    .error-banner.visible { display: block; }
+
+    .results {
+      display: none;
+      gap: 20px;
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: start;
+    }
+    .results.visible { display: grid; }
+
+    @media (max-width: 960px) {
+      .results.visible { grid-template-columns: 1fr; }
+    }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.08rem;
+      font-weight: 700;
+    }
+
+    .meta-badges {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .badge.accent { border-color: rgba(242, 169, 0, 0.45); color: var(--accent); }
+    .badge.graph { border-color: rgba(242, 169, 0, 0.55); color: #fcd34d; background: rgba(242, 169, 0, 0.12); }
+
+    .answer-body {
+      font-size: 0.95rem;
+      color: var(--text);
+      word-wrap: break-word;
+    }
+    .answer-body p { margin: 0 0 10px; }
+    .answer-body ul { margin: 6px 0 12px 18px; padding: 0; }
+    .answer-body li { margin-bottom: 5px; }
+
+    .courses-list {
+      display: grid;
+      gap: 14px;
+      margin-top: 18px;
+    }
+
+    .course-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+      transition: border-color 0.15s;
+    }
+    .course-card:hover { border-color: rgba(242, 169, 0, 0.5); }
+
+    .course-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .course-title {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    .course-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .course-desc {
+      margin: 8px 0 10px;
+      font-size: 0.87rem;
+      color: #cbd5e1;
+    }
+
+    .prereqs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      margin-top: 8px;
+    }
+
+    .prereq-pill {
+      font-size: 0.74rem;
+      padding: 3px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.85);
+    }
+    .prereq-pill.req { border-color: rgba(239, 68, 68, 0.55); color: #fca5a5; }
+    .prereq-pill.rec { border-color: rgba(245, 158, 11, 0.45); color: #fde68a; }
+
+    .small-btn {
+      background: var(--bg);
+      color: var(--accent);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .small-btn:hover { border-color: var(--accent); }
+
+    .graph-panel { position: sticky; top: 18px; }
+    .graph-panel.maximized {
+      position: fixed;
+      inset: 16px;
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+    }
+    .graph-toolbar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    #graph-container {
+      width: 100%;
+      height: 460px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    .graph-panel.maximized #graph-container {
+      flex: 1;
+      height: auto;
+      min-height: 0;
+    }
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 5px; }
+    .swatch { width: 10px; height: 10px; border-radius: 3px; }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <span class="brand-logo" aria-hidden="true">🦉</span>
+        <div>
+          <h1>Help! What course to take?!</h1>
+          <p>UdS B.Sc. Informatik Course Advisor · Neo4j 5 Vector + GraphRAG</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="status-pill" id="health-pill">
+          <span class="status-dot" id="health-dot"></span>
+          <span id="health-text">Checking Neo4j...</span>
+        </div>
+        <a class="btn-link" href="http://localhost:7474" target="_blank" rel="noopener">Neo4j Browser ↗</a>
+      </div>
+    </header>
+
+    <section class="card query-card">
+      <label for="question">What do you want to learn?</label>
+      <textarea
+        id="question"
+        placeholder="e.g. I want to learn machine learning and neural networks, or automated software testing..."
+      ></textarea>
+
+      <div class="chips-row">
+        <button type="button" class="chip" data-q="Where can I learn Java?">Learn Java</button>
+        <button type="button" class="chip" data-q="I want to learn machine learning and artificial intelligence">AI &amp; Machine Learning</button>
+        <button type="button" class="chip" data-q="How are compilers and operating systems built?">Compilers &amp; OS</button>
+        <button type="button" class="chip" data-q="I want to take Automated Debugging — what prerequisites do I need first?">Prereqs: Automated Debugging</button>
+        <button type="button" class="chip" data-q="Ich möchte etwas über Kryptographie und IT-Sicherheit lernen">Deutsch: Kryptographie &amp; Sicherheit</button>
+        <button type="button" class="chip" data-q="I want to study organic chemistry and clinical pharmacology">Out-of-Catalogue Check</button>
+      </div>
+
+      <div class="controls-grid">
+        <div>
+          <label for="term-override">Target Term</label>
+          <select id="term-override">
+            <option value="" selected>Any term</option>
+            <option value="winter">Winter</option>
+            <option value="summer">Summer</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="language">Reply Language</label>
+          <select id="language">
+            <option value="">Auto (match question)</option>
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+          </select>
+        </div>
+
+        <div>
+          <button type="button" class="ask-btn" id="ask-btn">
+            <span class="spinner"></span>
+            <span id="ask-btn-label">Ask Advisor</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="error-banner" id="error-banner"></div>
+    </section>
+
+    <section class="results" id="results">
+      <div>
+        <div class="card">
+          <div class="section-head">
+            <h2>Grounded Recommendation</h2>
+            <div class="meta-badges">
+              <span class="badge accent" id="term-badge">Term: -</span>
+              <span class="badge" id="latency-badge">- ms</span>
+            </div>
+          </div>
+          <div class="answer-body" id="answer-body"></div>
+        </div>
+
+        <div class="courses-list" id="courses-list"></div>
+      </div>
+
+      <aside class="card graph-panel" id="graph-panel">
+        <div class="section-head">
+          <h2 id="graph-title">Knowledge Subgraph</h2>
+          <div class="graph-toolbar">
+            <button type="button" class="small-btn" id="toggle-meta-btn">Hide Area/Chair/Term</button>
+            <button type="button" class="small-btn" id="zoom-in-btn" title="Zoom in">+</button>
+            <button type="button" class="small-btn" id="zoom-out-btn" title="Zoom out">−</button>
+            <button type="button" class="small-btn" id="fit-graph-btn">Fit View</button>
+            <button type="button" class="small-btn" id="maximize-graph-btn">Maximize</button>
+            <button type="button" class="small-btn" id="reset-graph-btn" style="display: none;">Back to Query Graph</button>
+          </div>
+        </div>
+        <div id="graph-container"></div>
+        <div class="legend">
+          <span class="legend-item"><span class="swatch" style="background:#6366f1;"></span>Recommended Course</span>
+          <span class="legend-item"><span class="swatch" style="background:#f59e0b;"></span>Prerequisite</span>
+          <span class="legend-item"><span class="swatch" style="background:#10b981;"></span>Area</span>
+          <span class="legend-item"><span class="swatch" style="background:#a855f7;"></span>Chair</span>
+          <span class="legend-item"><span class="swatch" style="background:#14b8a6;"></span>Term</span>
+        </div>
+      </aside>
+    </section>
+
+    <footer>
+      Unofficial portfolio project · Grounded in UdS <em>Modulhandbuch Informatik B.Sc.</em> (1. Oktober 2026) · Always verify details in LSF before enrolling.
+    </footer>
+  </div>
+
+  <script>
+    const questionEl = document.getElementById("question");
+    const termOverrideEl = document.getElementById("term-override");
+    const languageEl = document.getElementById("language");
+    const askBtn = document.getElementById("ask-btn");
+    const askBtnLabel = document.getElementById("ask-btn-label");
+    const errorBanner = document.getElementById("error-banner");
+    const resultsEl = document.getElementById("results");
+    const answerBodyEl = document.getElementById("answer-body");
+    const coursesListEl = document.getElementById("courses-list");
+    const termBadgeEl = document.getElementById("term-badge");
+    const latencyBadgeEl = document.getElementById("latency-badge");
+    const graphPanelEl = document.getElementById("graph-panel");
+    const graphContainer = document.getElementById("graph-container");
+    const graphTitleEl = document.getElementById("graph-title");
+    const toggleMetaBtn = document.getElementById("toggle-meta-btn");
+    const zoomInBtn = document.getElementById("zoom-in-btn");
+    const zoomOutBtn = document.getElementById("zoom-out-btn");
+    const fitGraphBtn = document.getElementById("fit-graph-btn");
+    const maximizeGraphBtn = document.getElementById("maximize-graph-btn");
+    const resetGraphBtn = document.getElementById("reset-graph-btn");
+
+    let network = null;
+    let queryGraphData = null;
+    let activeGraphData = null;
+    let showMetaNodes = true;
+
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function renderMarkdown(text) {
+      const escaped = escapeHtml(text);
+      const lines = escaped.split(/\r?\n/);
+      let html = "";
+      let inList = false;
+      for (const rawLine of lines) {
+        const line = rawLine.trim();
+        const formatted = line.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+        if (/^[-*]\s+/.test(line)) {
+          if (!inList) {
+            html += "<ul>";
+            inList = true;
+          }
+          html += `<li>${formatted.replace(/^[-*]\s+/, "")}</li>`;
+        } else {
+          if (inList) {
+            html += "</ul>";
+            inList = false;
+          }
+          if (line) {
+            html += `<p>${formatted}</p>`;
+          }
+        }
+      }
+      if (inList) html += "</ul>";
+      return html;
+    }
+
+    async function refreshHealth() {
+      const dot = document.getElementById("health-dot");
+      const text = document.getElementById("health-text");
+      try {
+        const res = await fetch("/health");
+        const data = await res.json();
+        if (res.ok && data.neo4j === "connected") {
+          dot.className = "status-dot ok";
+          const keyNote = data.openai_configured ? "API key ready" : "Add OPENAI_API_KEY in .env";
+          text.textContent = `Neo4j: ${data.courses_loaded} courses (${data.embeddings_loaded} embedded) · ${keyNote}`;
+        } else {
+          dot.className = "status-dot err";
+          text.textContent = "Neo4j unreachable";
+        }
+      } catch {
+        dot.className = "status-dot err";
+        text.textContent = "API offline";
+      }
+    }
+    refreshHealth();
+
+    document.querySelectorAll(".chip").forEach((chip) => {
+      chip.addEventListener("click", () => {
+        questionEl.value = chip.dataset.q || "";
+        questionEl.focus();
+      });
+    });
+
+    function showError(msg) {
+      errorBanner.textContent = msg;
+      errorBanner.classList.add("visible");
+    }
+
+    function clearError() {
+      errorBanner.textContent = "";
+      errorBanner.classList.remove("visible");
+    }
+
+    function renderGraph(graphData, title = "Knowledge Subgraph") {
+      activeGraphData = graphData;
+      graphTitleEl.textContent = title;
+      if (!graphData || !graphData.nodes || graphData.nodes.length === 0) {
+        graphContainer.innerHTML = "<p style='padding:20px;color:#94a3b8;'>No graph nodes returned.</p>";
+        return;
+      }
+
+      const filteredNodes = graphData.nodes.filter((n) =>
+        showMetaNodes ? true : n.group === "course" || n.group === "prereq"
+      );
+      const allowedIds = new Set(filteredNodes.map((n) => n.id));
+      const filteredEdges = (graphData.edges || []).filter(
+        (e) => allowedIds.has(e.source) && allowedIds.has(e.target)
+      );
+
+      if (typeof vis === "undefined" || !vis.Network) {
+        graphContainer.innerHTML =
+          "<div style='padding:16px;font-size:0.85rem;color:#cbd5e1;overflow:auto;height:100%;'>" +
+          "<strong>Graph Nodes:</strong> " +
+          filteredNodes.map((n) => escapeHtml(`${n.label} [${n.group}]`)).join(", ") +
+          "<br><br><strong>Edges:</strong><br>" +
+          filteredEdges.map((e) => escapeHtml(`${e.source} -[${e.label}${e.type ? ":" + e.type : ""}]-> ${e.target}`)).join("<br>") +
+          "</div>";
+        return;
+      }
+
+      const colors = {
+        course: { background: "#4f46e5", border: "#818cf8" },
+        prereq: { background: "#d97706", border: "#fbbf24" },
+        area: { background: "#059669", border: "#34d399" },
+        chair: { background: "#7e22ce", border: "#c084fc" },
+        term: { background: "#0d9488", border: "#2dd4bf" },
+      };
+
+      const nodesDS = new vis.DataSet(
+        filteredNodes.map((n) => ({
+          id: n.id,
+          label: n.label,
+          shape: n.group === "course" || n.group === "prereq" ? "box" : "ellipse",
+          color: colors[n.group] || colors.course,
+          font: { color: "#f8fafc", size: n.group === "course" ? 13 : 11, face: "Inter, sans-serif" },
+          margin: 8,
+          title: n.meta && n.meta.cp ? `${n.label} (${n.meta.cp} CP)` : n.label,
+        }))
+      );
+
+      const edgesDS = new vis.DataSet(
+        filteredEdges.map((e) => {
+          const isReq = e.label === "REQUIRES";
+          const isRequired = e.type === "required";
+          return {
+            from: e.source,
+            to: e.target,
+            arrows: "to",
+            label: isReq ? (isRequired ? "requires" : "recommended") : e.label.toLowerCase(),
+            dashes: isReq && !isRequired,
+            color: {
+              color: isReq ? (isRequired ? "#ef4444" : "#f59e0b") : "#475569",
+            },
+            font: { color: "#94a3b8", size: 10, strokeWidth: 0 },
+            width: isReq ? (isRequired ? 2.4 : 1.6) : 1,
+          };
+        })
+      );
+
+      network = new vis.Network(
+        graphContainer,
+        { nodes: nodesDS, edges: edgesDS },
+        {
+          physics: {
+            barnesHut: { gravitationalConstant: -3800, springLength: 135, damping: 0.25 },
+            stabilization: { iterations: 120 },
+          },
+          interaction: { hover: true, dragView: true, zoomView: false, navigationButtons: false },
+          layout: { improvedLayout: true },
+        }
+      );
+    }
+
+    graphContainer.addEventListener("wheel", (e) => {
+      if (!network) return;
+      e.preventDefault();
+      const scale = network.getScale();
+      if (e.ctrlKey || e.metaKey) {
+        const factor = Math.exp(-e.deltaY * 0.008);
+        const nextScale = Math.min(4, Math.max(0.2, scale * factor));
+        network.moveTo({ scale: nextScale, animation: false });
+      } else {
+        const pos = network.getViewPosition();
+        network.moveTo({
+          position: {
+            x: pos.x + e.deltaX / scale,
+            y: pos.y + e.deltaY / scale,
+          },
+          animation: false,
+        });
+      }
+    }, { passive: false });
+
+    zoomInBtn.addEventListener("click", () => {
+      if (!network) return;
+      const nextScale = Math.min(4, network.getScale() * 1.25);
+      network.moveTo({ scale: nextScale, animation: { duration: 150 } });
+    });
+
+    zoomOutBtn.addEventListener("click", () => {
+      if (!network) return;
+      const nextScale = Math.max(0.2, network.getScale() / 1.25);
+      network.moveTo({ scale: nextScale, animation: { duration: 150 } });
+    });
+
+    function setGraphMaximized(maximized) {
+      graphPanelEl.classList.toggle("maximized", maximized);
+      maximizeGraphBtn.textContent = maximized ? "Restore" : "Maximize";
+      if (network) {
+        requestAnimationFrame(() => {
+          network.redraw();
+          network.fit({ animation: true });
+        });
+      }
+    }
+
+    maximizeGraphBtn.addEventListener("click", () => {
+      setGraphMaximized(!graphPanelEl.classList.contains("maximized"));
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && graphPanelEl.classList.contains("maximized")) {
+        setGraphMaximized(false);
+      }
+    });
+
+    toggleMetaBtn.addEventListener("click", () => {
+      showMetaNodes = !showMetaNodes;
+      toggleMetaBtn.textContent = showMetaNodes ? "Hide Area/Chair/Term" : "Show Area/Chair/Term";
+      if (activeGraphData) {
+        renderGraph(activeGraphData, graphTitleEl.textContent);
+      }
+    });
+
+    fitGraphBtn.addEventListener("click", () => {
+      if (network) network.fit({ animation: true });
+    });
+
+    resetGraphBtn.addEventListener("click", () => {
+      if (queryGraphData) {
+        resetGraphBtn.style.display = "none";
+        renderGraph(queryGraphData, "Knowledge Subgraph");
+      }
+    });
+
+    async function loadCourseStudyPath(courseName) {
+      clearError();
+      try {
+        const res = await fetch(`/course/${encodeURIComponent(courseName)}`);
+        const data = await res.json();
+        if (!res.ok) {
+          showError(data.detail || "Could not load study path.");
+          return;
+        }
+        resetGraphBtn.style.display = "inline-block";
+        renderGraph(data.study_path, `Study Path: ${courseName}`);
+      } catch (err) {
+        showError(`Failed to load study path: ${err.message}`);
+      }
+    }
+
+    function renderCourses(courses) {
+      coursesListEl.innerHTML = "";
+      if (!courses || courses.length === 0) return;
+      for (const c of courses) {
+        const termText = c.term ? c.term : "irregular (≥2 yrs)";
+        const card = document.createElement("article");
+        card.className = "course-card";
+        const prereqPills = (c.prerequisites || [])
+          .map((p) => {
+            const cls = p.type === "required" ? "req" : "rec";
+            return `<span class="prereq-pill ${cls}">${escapeHtml(p.name)} (${escapeHtml(p.type)})</span>`;
+          })
+          .join("");
+        const taughtBadge = (c.languages_taught && c.languages_taught.length)
+          ? `<span class="badge accent">Teaches: ${escapeHtml(c.languages_taught.join(", "))}</span>`
+          : "";
+        const usedOnly = (c.languages_used || []).filter(
+          (l) => !(c.languages_taught || []).includes(l)
+        );
+        const usedBadge = usedOnly.length
+          ? `<span class="badge">Uses: ${escapeHtml(usedOnly.join(", "))}</span>`
+          : "";
+        const descFull = String(c.description || "");
+        const isLongDesc = descFull.length > 380;
+        const descShort = isLongDesc ? descFull.slice(0, 380).trimEnd() + "…" : descFull;
+
+        card.innerHTML = `
+          <div class="course-top">
+            <div>
+              <h3 class="course-title">${escapeHtml(c.name)}</h3>
+              <div class="course-sub">
+                ${escapeHtml(c.area || "Other")} · ${escapeHtml(c.chair || "UdS Informatik")}
+              </div>
+            </div>
+            <button type="button" class="small-btn study-path-btn">Study Path</button>
+          </div>
+          <div class="meta-badges">
+            <span class="badge accent">${escapeHtml(String(c.cp))} CP</span>
+            <span class="badge">Term: ${escapeHtml(termText)}</span>
+            <span class="badge">Match: ${(Number(c.score) * 100).toFixed(1)}%</span>
+            ${taughtBadge}
+            ${usedBadge}
+            ${c.via_graph ? '<span class="badge graph">Graph prereq</span>' : ""}
+          </div>
+          <p class="course-desc">${escapeHtml(descShort)}</p>
+          ${isLongDesc ? '<button type="button" class="small-btn toggle-desc-btn" style="margin-bottom:8px;">Show full syllabus</button>' : ""}
+          <div class="prereqs-row">
+            <span style="font-size:0.76rem;color:#94a3b8;font-weight:600;">Prerequisites:</span>
+            ${prereqPills || '<span style="font-size:0.78rem;color:#94a3b8;">None listed</span>'}
+          </div>
+        `;
+        if (isLongDesc) {
+          let expanded = false;
+          const descEl = card.querySelector(".course-desc");
+          const toggleBtn = card.querySelector(".toggle-desc-btn");
+          toggleBtn.addEventListener("click", () => {
+            expanded = !expanded;
+            descEl.textContent = expanded ? descFull : descShort;
+            toggleBtn.textContent = expanded ? "Show less" : "Show full syllabus";
+          });
+        }
+        card.querySelector(".study-path-btn").addEventListener("click", () => {
+          loadCourseStudyPath(c.name);
+        });
+        coursesListEl.appendChild(card);
+      }
+    }
+
+    async function submitQuery() {
+      const question = questionEl.value.trim();
+      if (question.length < 2) {
+        showError("Please enter a short description of what you want to learn.");
+        return;
+      }
+
+      clearError();
+      askBtn.disabled = true;
+      askBtn.classList.add("loading");
+      askBtnLabel.textContent = "Thinking...";
+
+      const body = { question };
+      if (termOverrideEl.value) body.term = termOverrideEl.value;
+      if (languageEl.value) body.language = languageEl.value;
+
+      try {
+        const res = await fetch("/ask", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(body),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          const detail = Array.isArray(data.detail)
+            ? data.detail.map((d) => d.msg).join("; ")
+            : data.detail || "Request failed";
+          showError(detail);
+          return;
+        }
+
+        resultsEl.classList.add("visible");
+        termBadgeEl.textContent = `Target term: ${data.inferred_term}`;
+        latencyBadgeEl.textContent = `${data.latency_ms} ms`;
+        answerBodyEl.innerHTML = renderMarkdown(data.answer);
+        renderCourses(data.courses);
+        queryGraphData = data.graph;
+        resetGraphBtn.style.display = "none";
+        renderGraph(data.graph, "Knowledge Subgraph");
+      } catch (err) {
+        showError(`Could not reach FastAPI backend: ${err.message}`);
+      } finally {
+        askBtn.disabled = false;
+        askBtn.classList.remove("loading");
+        askBtnLabel.textContent = "Ask Advisor";
+      }
+    }
+
+    askBtn.addEventListener("click", submitQuery);
+    questionEl.addEventListener("keydown", (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key === "Enter") {
+        e.preventDefault();
+        submitQuery();
+      }
+    });
+  </script>
+</body>
+</html>

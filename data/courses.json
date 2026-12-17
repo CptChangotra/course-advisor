@@ -1,0 +1,1153 @@
+[
+  {
+    "name": "Perspektiven der Informatik",
+    "cp": 2,
+    "area": "Other",
+    "chair": "Studiendekan der Fakultät Mathematik und Informatik",
+    "term": "winter",
+    "recommended_semester": 1,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Frühzeitige Motivierung und Überblick über die zentralen wissenschaftlichen Fragestellungen der Informatik, sowie über die\nKompetenzen der Saarbrücker Informatik.\nInhalt\nVorträge durch wöchentlich wechselnde Dozent/inn/en bieten einen Querschnitt durch die Forschungsthemen der Saarbrücker Informatik. Die Themen spannen einen attraktiven Bogen von aktuellster Forschung zu anspruchsvollen Problemen\nder industriellen Praxis.",
+    "description": "Early motivation and broad overview of central scientific research questions in computer science and the competencies of Saarbrücken Informatics. Weekly lectures by rotating faculty cover a spectrum from cutting-edge academic research to demanding industrial problems.",
+    "language": "de"
+  },
+  {
+    "name": "Mathematik für Informatiker 1",
+    "cp": 9,
+    "area": "Math",
+    "chair": "Prof. Dr. Joachim Weickert",
+    "term": "winter",
+    "recommended_semester": 1,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "• Erarbeitung von mathematischem Grundlagenwissen, das im Rahmen eines Informatik- bzw. Bioinformatikstudiums\nbenötigt wird\n• Fähigkeit zur Formalisierung und Abstraktion\n• Befähigung zur Aneignung weiteren mathematischen Wissens mit Hilfe von Lehrbüchern\nInhalt\nDie Zahlen geben die Gesamtzahl der Doppelstunden an.\nDISKRETE MATHEMATIK UND EINDIMENSIONALE ANALYSIS\nA. Grundlagen der diskreten Mathematik (8)\n1. Mengen (1)\n2. Logik (1)\n3. Beweisprinzipien, incl. vollst. Induktion (1)\n4. Relationen (1)\n5. Abbildungen (2)\n- injektiv, surjektiv, bijektiv\n- Mächtigkeit, Abzählbarkeit\n- Schubfachprinzip\n6. Primzahlen und Teiler (1)\n7. Modulare Arithmetik (1\nB. Eindimensionale Analysis (22)\nB.1 Zahlen, Folgen und Reihen (8)\n8. Axiomatik der reellen Zahlen, sup, inf (1)\n9. Komplexe Zahlen (1)\n10. Folgen (1 1/2)\n11. Landau'sche Symbole (1/2)\n12. Reihen: Konvergenzkriterien, absolute Kgz. (2)\n13. Potenzreihen (1/2)\n14. Zahlendarstellungen (1/2)\n15. Binomialköffizienten und Binomialreihe (1)\nB.2 Eindimensionale Differentialrechnung (8)\n16. Stetigkeit (1)\n17. Elementare Funktionen (1)\n18. Differenzierbarkeit (1 1/2)\n19. Mittelwertsätze und L'Hospital (1/2)\n20. Satz von Taylor (1)\n21. Lokale Extrema, Konvexität, Kurvendiskussion (2)\n22. Numerische Differentiation (1)\nB.3 Eindimensionale Integralrechnung (6)\n23. Das bestimmte Integral (2)\n24. Das unbestimmte Integral und die Stammfunktion (1)\n25. Uneigentliche Integrale (1)\n26. Numerische Verfahren zur Integration (1)\n27. Kurven und Bogenlänge (1)",
+    "description": "Foundational mathematics for computer science covering formalization, abstraction, and textbook self-study. Topics: discrete mathematics (sets, logic, proof techniques and induction, relations, cardinality, primes and modular arithmetic) and single-variable calculus (real/complex numbers, sequences, Landau notation, series, continuity, differentiation, Taylor's theorem, integration, and improper integrals).",
+    "language": "de"
+  },
+  {
+    "name": "Mathematik für Informatiker 2",
+    "cp": 9,
+    "area": "Math",
+    "chair": "Prof. Dr. Joachim Weickert",
+    "term": "summer",
+    "recommended_semester": 2,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "• Erarbeitung von mathematischem Grundlagenwissen, das im Rahmen eines Informatik- bzw. Bioinformatikstudiums\nbenötigt wird\n• Fähigkeit zur Formalisierung und Abstraktion\n• Befähigung zur Aneignung weiteren mathematischen Wissens mit Hilfe von Lehrbüchern\nInhalt\nDie Zahlen geben die Gesamtzahl der Doppelstunden an.\nLINEARE ALGEBRA\nC. Algebraische Strukturen (5)\n29. Gruppen (2)\n30. Ringe und Körper (1)\n31. Polynomringe über allgemeinen Körpern (1/2)\n32. Boole'sche Algebren (1/2)\nD. Lineare Algebra (21)\n33. Vektorräume (2)\n- Def., Bsp.,\n- lineare Abb.\n- Unterraum,\n- Erzeugnis, lineare Abhängigkeit, Basis, Austauschsatz\n34. Lineare Abb. (Bild, Kern) (1)\n35. Matrixschreibweise für lineare Abbildungen (1 1/2)\n- Interpretation als lineare Abbildungen\n- Multiplikation durch Hintereinanderausführung\n- Ringstruktur\n- Inverses\n36. Rang einer Matrix (1/2)\n37. Gauss-Algorithmus für lineare Gleichungssysteme: (2)\n- Gausselimination (1)\n- Lösungstheorie (1)\n38. Iterative Verfahren für lineare Gleichungssysteme (1)\n39. Determinanten (1)\n40. Euklidische Vektorräume, Skalarprodukt (1)\n41. Funktionalanalytische Verallgemeinerungen (1)\n42. Orthogonalität (2)\n43. Fourierreihen (1)\n44. Orthogonale Matrizen (1)\n45. Eigenwerte und Eigenvektoren (1)\n46. Eigenwerte und Eigenvektoren symmetrischer Matrizen (1)\n47. Quadratische Formen und positiv definite Matrizen (1)\n48. Quadriken (1)\n50. Matrixnormen und Eigenwertabschätzungen (1)\n51. Numerische Berechnung von Eigenwerten und Eigenvektoren (1)",
+    "description": "Foundational mathematics for computer science with emphasis on algebraic structures and linear algebra. Topics: groups, rings, fields, polynomial rings, Boolean algebras, vector spaces, linear maps, matrices, rank, Gaussian elimination, iterative solvers, determinants, inner-product spaces, orthogonality, Fourier series, eigenvalues/eigenvectors, quadratic forms, and numerical eigenvalue computation.",
+    "language": "de"
+  },
+  {
+    "name": "Mathematik für Informatiker 3",
+    "cp": 9,
+    "area": "Math",
+    "chair": "Prof. Dr. Joachim Weickert",
+    "term": "winter",
+    "recommended_semester": 3,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 2",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "• Erarbeitung von mathematischem Grundlagenwissen, das im Rahmen eines Informatik- bzw. Bioinformatikstudiums\nbenötigt wird\n• Fähigkeit zur Formalisierung und Abstraktion\n• Befähigung zur Aneignung weiteren mathematischen Wissens mit Hilfe von Lehrbüchern\nInhalt\nDie Zahlen geben die Gesamtzahl der Doppelstunden an.\nSTOCHASTIK, NUMERIK UND MEHRDIMENSIONALE ANALYSIS\nE. NUMERISCHE ERGÄNZUNGEN (3)\n52. Banachscher Fixpunktsatz (1)\n53. Interpolation, incl. Splines (2)\nF. MEHRDIMENSIONALE ANALYSIS UND NUMERIK (11)\n54. Stetigkeit und Differentialoperatoren für skalarwertige Funktionen (2)\n55. Differentialoperatoren für vektorwertige Funktionen (1)\n56. Totale Differenzierbarkeit (1/2)\n57. Mittelwertsatz und Satz von Taylor (1 1/2)\n58. Extrema von Funktionen mehrerer Variabler (1)\n59. Das Newton-Verfahren (1)\n60. Extrema mit Nebenbedingungen (1)\n61. Mehrfachintegrale (1)\n62. Die Umkehrfunktion und die Transformationsregel (1)\n63. Variationsrechnung (1)\nG. STOCHASTIK (16)\n64. Grundbegriffe (Ws., Stichprobenraum) (1/3)\n65. Kombinatorik (2/3)\n66. Erzeugende Funktionen (1)\n67. Bedingte Wahrscheinlichkeiten (1)\n68. Zufallsvariable, Erwartungswert, Varianz (2) (Systemzuverlässigkeit, Varianz, Kovarianz, Jensen)\n69. Abschätzungen für Abweichungen vom Mittelwert (1) (Momente, Schranken von Markov,\nChebyshev, Chernoff, schwaches Gesetz der grossen Zahlen)\n70. Wichtige diskrete Verteilungen (1)\n71. Wichtige kontinuierliche Verteilungen (1) (incl. zentraler Grenzwertsatz)\n72. Multivariate Verteilungen und Summen von Zufallsvariablen (1)\n73. Parameterschätzung und Konfidenzintervalle (1)\n74. Hypothesentests (1)\n75. Methode der kleinsten Quadrate (1)\n76. Robuste Statistik (2/3)\n77. Fehlerfortpflanzung (1/3)\n78. Markowketten (2)\n79. Pseudozufallszahlen und Monte-Carlo-Simulation (1)",
+    "description": "Foundational mathematics covering numerical methods, multivariable calculus, and stochastics. Topics: Banach fixed-point theorem, spline interpolation, multivariable differentiation, Taylor's theorem, constrained optimization, Newton's method, multiple integrals, calculus of variations, probability spaces, combinatorics, distributions, confidence intervals, hypothesis testing, least squares, Markov chains, and Monte Carlo simulation.",
+    "language": "de"
+  },
+  {
+    "name": "Big Data Engineering",
+    "cp": 6,
+    "area": "Systems",
+    "chair": "Prof. Dr. Jens Dittrich",
+    "term": "summer",
+    "recommended_semester": 4,
+    "prerequisites": [
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Grundzüge von Algorithmen und Datenstrukturen",
+        "type": "recommended"
+      },
+      {
+        "name": "Software Engineering Lab (Softwarepraktikum)",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [
+      "SQL",
+      "PostgreSQL",
+      "MongoDB",
+      "Spark",
+      "Flink",
+      "MapReduce"
+    ],
+    "languages_used": [
+      "SQL",
+      "PostgreSQL",
+      "SQLite",
+      "MongoDB",
+      "Spark",
+      "Flink",
+      "MapReduce",
+      "JDBC",
+      "NoSQL",
+      "RDF"
+    ],
+    "description_original": "Die Vorlesung vermittelt grundlegende Kenntnisse über fundamental Konzepte von Datenmanagement und Datenanalyse im\nKontext von Big Data und Data Science.\nIm Rahmen der Übungen kann während des Semesters ein durchgehendes Projekt durchgeführt. Dies kann zum Beispiel ein\nsoziales Netzwerk (im Stil von Facebook) sein bzw. jedes andere Projekt, in dem Techniken des Datenmanagements eingeübt\nwerden können (z.B. naturwissenschaftliche Daten, Bilddaten, andere Webapplikationen, etc.). Zunächst wird dieses Projekt\nin E/R modelliert, dann umgesetzt und implementiert in einem Datenbankschema. Danach wird das Projekt erweitert, um\nauch unstrukturierte Daten verwalten und analysieren zu können. Insgesamt werden so an einem einzigen Projekt alle fundamentalen Techniken gezeigt, die für das Verwalten und Analysieren von Daten wichtig sind.\nInhalt\n1 Einführung und Einordnung\nEinordnung und Abgrenzung: Data Science\nWert von Daten: Das Gold des 21. Jahrhunderts\nBedeutung von Datenbanksystemen\nArchitekturen: 2-Tier, 3-Tier, etc\nWas sind eigentlich Daten?\nModellierung vs Realität\nKosten mangelhafter Modellierung\nDatenbanksystem nutzen vs selbst entwickeln\nPositive Beispiele für Apps\nAnforderungen",
+    "description": "Fundamental concepts of data management and data analysis in Big Data and Data Science, supported by an end-to-end semester project modeling and scaling structured and unstructured data. Topics: E/R and relational modeling, graphs/RDF, relational algebra, SQL (PostgreSQL), ACID transactions, indexing, query optimization, temporal/spatial data, recovery (UNDO/REDO), concurrency control, ETL, data cleaning, and NoSQL (MongoDB, MapReduce, Flink, Spark).",
+    "language": "de"
+  },
+  {
+    "name": "Elements of Machine Learning",
+    "cp": 6,
+    "area": "AI/ML",
+    "chair": "Prof. Dr. Jilles Vreeken",
+    "term": "winter",
+    "recommended_semester": 4,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 2",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [
+      "R"
+    ],
+    "languages_used": [
+      "R"
+    ],
+    "description_original": "In this course we will discuss the foundations – the elements – of machine learning. In particular, we will focus on the ability\nof, given a data set, to choose an appropriate method for analyzing it, to select the appropriate parameters for the model\ngenerated by that method and to assess the quality of the resulting model. Both theoretical and practical aspects will be\ncovered. What we cover will be relevant for computer scientists in general as well as for other scientists involved in data\nanalysis and modeling.\nInhalt\nThe lecture covers basic machine learning methods, in particular the following contents:\n• Introduction to statistical learning\n• Overview over Supervised Learning\n• Linear Regression\n• Linear Classification\n• Splines\n• Model selection and estimation of the test errors\n• Maximum-Likelihood Methods\n• Additive Models\n• Decision trees\n• Boosting\n• Dimensionality reduction\n• Unsupervised learning\n• Clustering\n• Visualization",
+    "description": "In this course we will discuss the foundations – the elements – of machine learning. In particular, we will focus on the ability of, given a data set, to choose an appropriate method for analyzing it, to select the appropriate parameters for the model generated by that method and to assess the quality of the resulting model. Both theoretical and practical aspects will be covered. What we cover will be relevant for computer scientists in general as well as for other scientists involved in data analysis and modeling. Topics: The lecture covers basic machine learning methods, in particular the following contents: Introduction to statistical learning; Overview over Supervised Learning; Linear Regression; Linear Classification; Splines; Model selection and estimation of the test errors; Maximum-Likelihood Methods; Additive Models; Decision trees; Boosting; Dimensionality reduction; Unsupervised learning; Clustering; Visualization. Exercises use the programming language R (with an introduction to R in the first tutorial).",
+    "language": "en"
+  },
+  {
+    "name": "Grundzüge der Theoretischen Informatik",
+    "cp": 9,
+    "area": "Theory",
+    "chair": "Prof. Dr. Raimund Seidel",
+    "term": "winter",
+    "recommended_semester": 3,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 2",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Die Studierenden kennen verschiedene Rechenmodelle und ihre relativen Stärken und Mächtigkeiten.\nSie können für ausgewählte Probleme zeigen, ob diese in bestimmten Rechenmodellen lösbar sind oder nicht.\nSie verstehen den formalen Begriff der Berechenbarkeit wie auch der Nicht-Berechenbarkeit.\nSie können Probleme aufeinander reduzieren.\nSie sind vertraut mit den Grundzügen der Ressourcenbeschränkung (Zeit, Platz) für Berechnungen und der sich daraus ergebenden Komplexitätstheorie.\nInhalt\nDie Sprachen der Chomsky Hierarchie und ihre verschiedenen Definitionen über Grammatiken und Automaten; Abschlusseigenschaften; Klassifikation von bestimmten Sprachen („Pumping lemmas“);\nDeterminismus und Nicht-Determinismus;\nTuring Maschinen und äquivalente Modelle von allgemeiner Berechenbarkeit (z.B. μ-rekursive Funktionen, Random Access\nMachines) Reduzierbarkeit, Entscheidbarkeit, Nicht-Entscheidbarkeit;\nDie Komplexitätsmaße Zeit und Platz; die Komplexitätsklassen P und NP;\nGrundzüge der Theorie der NP-Vollständigkeit",
+    "description": "Foundations of theoretical computer science covering models of computation, decidability, reductions, and resource-bounded complexity. Topics: Chomsky hierarchy, grammars and automata, pumping lemmas, determinism vs. non-determinism, Turing machines and equivalent models, reducibility, undecidability, time and space complexity, classes P and NP, and NP-completeness.",
+    "language": "de"
+  },
+  {
+    "name": "Grundzüge von Algorithmen und Datenstrukturen",
+    "cp": 6,
+    "area": "Theory",
+    "chair": "Prof. Dr. Raimund Seidel",
+    "term": "winter",
+    "recommended_semester": 3,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 2",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Die Studierenden lernen die wichtigsten Methoden des Entwurfs von Algorithmen und Datenstrukturen kennen: Teile-und-Herrsche, Dynamische Programmierung, inkrementelle Konstruktion, „Greedy“, Dezimierung, Hierarchisierung, Randomisierung.\nSie lernen Algorithmen und Datenstrukturen bzgl. Zeit- und Platzverbrauch für das übliche RAM Maschinenmodell zu analysieren\nund auf Basis dieser Analysen zu vergleichen. Sie lernen verschiedene Arten der Analyse (schlechtester Fall, amortisiert, erwartet) einzusetzen.\nDie Studierenden lernen wichtige effiziente Datenstrukturen und Algorithmen kennen. Sie sollen die Fähigkeit erwerben,\nvorhandene Methoden durch theoretische Analysen und Abwägungen für ihre Verwendbarkeit in tatsächlich aufretenden\nSzenarien zu prüfen. Ferner sollen die Studierenden die Fähigkeit trainieren, Algorithmen und Datenstrukturen unter dem\nAspekt von Performanzgarantien zu entwickeln oder anzupassen\nInhalt",
+    "description": "Core methods for designing, analyzing, and selecting efficient algorithms and data structures under performance guarantees. Topics: divide-and-conquer, dynamic programming, incremental construction, greedy algorithms, randomization, and worst-case, amortized, and expected-case runtime and space complexity analysis in the RAM model.",
+    "language": "de"
+  },
+  {
+    "name": "Nebenläufige Programmierung",
+    "cp": 6,
+    "area": "Systems",
+    "chair": "Prof. Dr.-Ing. Holger Hermanns",
+    "term": "summer",
+    "recommended_semester": 4,
+    "prerequisites": [
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Grundzüge der Theoretischen Informatik",
+        "type": "recommended"
+      },
+      {
+        "name": "Software Engineering Lab (Softwarepraktikum)",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [
+      "Java",
+      "pseuCo",
+      "Go",
+      "Rust"
+    ],
+    "languages_used": [
+      "Java",
+      "pseuCo",
+      "Go",
+      "Rust"
+    ],
+    "description_original": "Die Teilnehmer lernen die Nebenläufigkeit von Berechnungen als ein weitreichendes, grundlegendes Prinzip in der Theorie\nund Anwendung der modernen Informatik kennen. Durch die Untersuchung und Verwendung unterschiedlicher formaler\nModelle gewinnen die Teilnehmer ein vertiefes Verständnis von Nebenläufigkeit. Dabei lernen die Teilnehmer wichtige formale Konzepte der Informatik korrekt anzuwenden. Das im ersten Teil der Veranstaltung erworbene theoretische Wissen\nwird in der zweiten Hälfe in der (Programmier-)Praxis angewendet. Dabei lernen die Teilnehmer Verwendung der Programmierparadigmen „Shared Memory“ und „Message Passing“ zuerst gemeinsam in der Programmiersprache pseuCo, bevor sie\ndann diese Fähigkeiten auf Java und teilweise Rust übertragen. Außerdem lernen die Teilnehmer verschiedene Phänomene\ndes nebenläufigen Programmierens in den formalen Modellen zu beschreiben und mit deren Hilfe konkrete Lösungen für die\nPraxis abzuleiten. Des Weiteren untersuchen die Teilnehmer in der Praxis existierende Konzepte auf ihre Verlässlichkeit hin.\nEin spezifischer Aspekt dieser beruflichen Praxis ist das taktisch adäquate Reagieren auf Problemstellungen der Nebenläufigkeit unter engen Zeitvorgaben.\nInhalt\nNebenläufigkeit als Konzept\n• Potentieller Parallelismus\n• Tatsächlicher Parallelismus\n• Konzeptioneller Parallelismus\nNebenläufigkeit in der Praxis\n• Objektorientierung\n• Betriebssysteme\n• Multi-core Prozessoren, Coprozessoren\n• Programmierte Parallelität\n• Verteilte Systeme (Client-Server, Peer-to-Peer, Datenbanken, Internet)\nDie Schwierigkeit von Nebenläufigkeit\n• Ressourcenkonflikte\n• Fairness\n• Gegenseitiger Auschluss\n• Verklemmung (Deadlock)\n• gegenseitige Blockaden (Livelock)\n• Verhungern (Starvation)\nGrundlagen der Nebenläufigkeit\n• Sequentielle vs. Nebenläufige Prozesse\n• Zustände, Ereignisse und Transitionen\n• Transitionssysteme\n• Beobachtbares Verhalten\n• Determinismus vs. Nicht-Determinismus\n• Algebren und Operatoren\nCCS: Der Kalkül kommunizierender Prozesse\n• Konstruktion von Prozessen: Sequenz, Auswahl, Rekursion\n• Nebenläufigkeit und Interaktion\n• Strukturelle operationelle Semantik\n• Gleichheit von Beobachtungen\n• Implementierungsrelationen\n• CCS mit Datentransfer\nProgrammieren von Nebenläufigkeit\n• pseuCo\n• Message Passing in pseuCo und Go\n• Shared Memory in pseuCo und Java\n• Monitore und Semaphoren\n• Shared Objects und Threads in Java\n• Shared Objects und Threads als Transitionssysteme\nProgrammier- und Analyseunterstützung\n• Erkennung von Verklemmungen\n• Zusicherung von Sicherheit und Lebendigkeit\n• Model-Basiertes Design von Nebenläufigkeit\n• Software Architekturen für Nebenläufigkeit",
+    "description": "Concurrency as a foundational principle in computer science theory and software practice. Topics: parallelism and distributed concurrency, deadlocks/livelocks/starvation, transition systems, Calculus of Communicating Systems (CCS), observational equivalence, shared-memory and message-passing programming in pseuCo, Java, Go, and Rust, monitors, semaphores, and verification/model checking.",
+    "language": "de"
+  },
+  {
+    "name": "Programming 1",
+    "cp": 9,
+    "area": "Software Engineering",
+    "chair": "Prof. Dr.-Ing. Holger Hermanns",
+    "term": "winter",
+    "recommended_semester": 1,
+    "prerequisites": [],
+    "languages_taught": [
+      "OCaml"
+    ],
+    "languages_used": [
+      "OCaml"
+    ],
+    "description_original": "Programming 1 is an introduction to the foundations of computer science. Using the functional programming language\nOCaml, students learn to write programs, to understand precisely what programs mean, to prove them correct, and to analyse their running time. From the first day on, students work hands-on with an interpreter, which serves as a laboratory for\nexperimenting with programs and with the programming language itself.\nUpon completion of the module, students\n• can write well-structured functional programs in OCaml, using recursion, tail recursion and accumulators, higher-order\nand polymorphic functions, pattern matching, algebraic data types, options, and exceptions;\n• have acquired practical programming skills: experimenting with an interpreter, reading and reacting to type errors,\nsystematic testing and debugging, and using the standard library;\n• can design and implement recursive algorithms on numbers, lists, strings, and trees (e.g. sorting algorithms, search\ntrees, tries, prime factorisation);\n• understand static typing, polymorphism, and type inference;\n• can structure programs with modules, signatures, abstract data types, representation invariants, and functors;\n• can program with mutable state (references, arrays, loops, imperative data structures) and understand how data is\nrepresented in linear memory;\n• can specify functions mathematically, reason about termination, and prove recursive programs correct by induction\n(natural, structural, and well-founded induction);\n• can determine and classify the time complexity of algorithms (running-time functions, recurrences, asymptotic complexity classes);\n• understand the structure of programming languages and their formal description by grammars and inference rules\n(abstract and concrete syntax, static and dynamic semantics);\n• can implement the components of a language processor for a small functional language: lexer, a simple parser, type\nchecker, and evaluator;\n• are able to use the basic mathematical structures underlying computer science: sets, propositions, tuples, relations,\ndirected graphs, functions, and well-founded orders.\nInhalt\nsee above",
+    "description": "Programming 1 is an introduction to the foundations of computer science. Using the functional programming language OCaml, students learn to write programs, to understand precisely what programs mean, to prove them correct, and to analyse their running time. From the first day on, students work hands-on with an interpreter, which serves as a laboratory for experimenting with programs and with the programming language itself. Upon completion of the module, students; can write well-structured functional programs in OCaml, using recursion, tail recursion and accumulators, higher-order and polymorphic functions, pattern matching, algebraic data types, options, and exceptions; have acquired practical programming skills: experimenting with an interpreter, reading and reacting to type errors, systematic testing and debugging, and using the standard library; can design and implement recursive algorithms on numbers, lists, strings, and trees (e.g. sorting algorithms, search trees, tries, prime factorisation); understand static typing, polymorphism, and type inference; can structure programs with modules, signatures, abstract data types, representation invariants, and functors; can program with mutable state (references, arrays, loops, imperative data structures) and understand how data is represented in linear memory; can specify functions mathematically, reason about termination, and prove recursive programs correct by induction (natural, structural, and well-founded induction); can determine and classify the time complexity of algorithms (running-time functions, recurrences, asymptotic complexity classes); understand the structure of programming languages and their formal description by grammars and inference rules (abstract and concrete syntax, static and dynamic semantics); can implement the components of a language processor for a small functional language: lexer, a simple parser, type checker, and evaluator; are able to use the basic mathematical structures underlying computer science: sets, propositions, tuples, relations, directed graphs, functions, and well-founded orders. Topics: see above",
+    "language": "en"
+  },
+  {
+    "name": "Programming 2",
+    "cp": 9,
+    "area": "Software Engineering",
+    "chair": "Prof. Dr. Sebastian Hack",
+    "term": "summer",
+    "recommended_semester": 2,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [
+      "Java",
+      "C",
+      "RISC-V Assembly"
+    ],
+    "languages_used": [
+      "Java",
+      "C",
+      "RISC-V Assembly",
+      "C0"
+    ],
+    "description_original": "Programming 2 introduces the foundations of imperative and object-oriented programming. The course follows the software\nstack from the machine level (computer arithmetic, RISC-V machine code) via the systems language C to the object-oriented\nlanguage Java, and closes the loop with the formal semantics of a small imperative language and a simple compiler that\ntranslates it back to machine code. A central goal is that students can identify the different levels of abstraction at work in\nprogramming and move between them deliberately, so that they can reason about the behaviour, performance, and security\nof programs rather than relying on unexamined habits.\nAfter successfully completing the module, students\n• understand how computers represent numbers and execute programs, and can read, write, and debug small programs\nin RISC-V assembly, including function calls, the stack, and a calling convention;\n• can implement, debug, and test small to mid-size C programs, and understand the C memory model, pointers, dynamic\nmemory management, translation units, and the consequences of undefined behaviour;\n• can design, implement, debug, and test mid-size Java programs using classes, interfaces, inheritance, subtyping, dynamic dispatch, encapsulation, and immutability, use the Java Collections Framework, and can judge when an objectoriented decomposition is appropriate;\n• can implement fundamental data structures and algorithms (lists, trees, hash tables, dynamic programming) in an\nimperative language and choose suitable ones for a given programming task;\n• know the formal syntax, operational semantics, and a type system of a small imperative language with pointers and\nscopes, and can explain type safety and undefined behaviour in these terms;\n• can specify the functional correctness of programs, know the fundamental techniques and limits of testing (test oracles,\nblack-box and white-box testing, coverage criteria, fuzzing), can prove simple imperative programs correct with Hoare\nlogic and loop invariants, and understand how such proofs are mechanized via verification conditions;\n• understand how a high-level language is translated to machine code by working through the phases of a simple compiler (syntactic analysis, type checking, syntax-directed code generation);\n• have practical experience in independently completing programming projects of non-trivial size, including working\nwith an existing code base, automatic tests, and debugging tools.\nInhalt\n1. Computer arithmetic: positional notation, binary numbers, addition and subtraction, two’s-complement integers,\nshifts\n2. Machine code: the von Neumann architecture, the RV32I instruction set, the assembler, execution traces, the data\nsegment, memory segmentation, linking, calling functions (stack, calling convention)\n3. Simple algorithms at the machine level: number conversion, the sieve of Eratosthenes, insertion sort, evaluating\npolynomials with Horner’s method, cycle detection (tortoise and hare)\n4. Introduction to C: basics, execution traces, imperative variables, the C memory model, translation units, number\ntypes, control flow, expressions, calling functions, pointers, dynamic memory management, structs, input and output,\nundefined behaviour\n5. Algorithms and data structures: lists, trees, hashing, dynamic programming\n6. Formal semantics: the syntax of programming languages, abstract syntax and operational semantics of the language\nC0, extension by pointers (C0p) and scopes (C0b), a simple type system (C0t) and type safety\n7. Testing and verification: functional correctness and specifications, failures, testing (the oracle problem, black-box\ntesting, white-box testing and coverage, fuzzing), verification with Hoare logic, loop invariants, verification condition\ngeneration and mechanized verification\n8. Object-oriented programming with Java: compilation, main method, and packages; types and reference types;\nclasses; encapsulation; references, aliasing, and immutable objects; inheritance, subtyping, and dynamic dispatch;\noverriding and overloading methods; the Java Collections Framework; using object orientation properly; the expression problem and the visitor pattern; object-oriented programming in C\n9. A simple compiler: overview of syntactic analysis, type checking, syntax-directed code generation from C0 to RISC-V\nas well as lectures specifically designed for the individual programming projects (e.g. algorithmic background such as Dijkstra’s algorithm for route planning or bounding volume hierarchies for ray tracing).",
+    "description": "Programming 2 introduces the foundations of imperative and object-oriented programming. The course follows the software stack from the machine level (computer arithmetic, RISC-V machine code) via the systems language C to the object-oriented language Java, and closes the loop with the formal semantics of a small imperative language and a simple compiler that translates it back to machine code. A central goal is that students can identify the different levels of abstraction at work in programming and move between them deliberately, so that they can reason about the behaviour, performance, and security of programs rather than relying on unexamined habits. After successfully completing the module, students; understand how computers represent numbers and execute programs, and can read, write, and debug small programs in RISC-V assembly, including function calls, the stack, and a calling convention; can implement, debug, and test small to mid-size C programs, and understand the C memory model, pointers, dynamic memory management, translation units, and the consequences of undefined behaviour; can design, implement, debug, and test mid-size Java programs using classes, interfaces, inheritance, subtyping, dynamic dispatch, encapsulation, and immutability, use the Java Collections Framework, and can judge when an objectoriented decomposition is appropriate; can implement fundamental data structures and algorithms (lists, trees, hash tables, dynamic programming) in an imperative language and choose suitable ones for a given programming task; know the formal syntax, operational semantics, and a type system of a small imperative language with pointers and scopes, and can explain type safety and undefined behaviour in these terms; can specify the functional correctness of programs, know the fundamental techniques and limits of testing (test oracles, black-box and white-box testing, coverage criteria, fuzzing), can prove simple imperative programs correct with Hoare logic and loop invariants, and understand how such proofs are mechanized via verification conditions; understand how a high-level language is translated to machine code by working through the phases of a simple compiler (syntactic analysis, type checking, syntax-directed code generation); have practical experience in independently completing programming projects of non-trivial size, including working with an existing code base, automatic tests, and debugging tools. Topics: 1. Computer arithmetic: positional notation, binary numbers, addition and subtraction, two’s-complement integers, shifts 2. Machine code: the von Neumann architecture, the RV32I instruction set, the assembler, execution traces, the data segment, memory segmentation, linking, calling functions (stack, calling convention) 3. Simple algorithms at the machine level: number conversion, the sieve of Eratosthenes, insertion sort, evaluating polynomials with Horner’s method, cycle detection (tortoise and hare) 4. Introduction to C: basics, execution traces, imperative variables, the C memory model, translation units, number types, control flow, expressions, calling functions, pointers, dynamic memory management, structs, input and output, undefined behaviour 5. Algorithms and data structures: lists, trees, hashing, dynamic programming 6. Formal semantics: the syntax of programming languages, abstract syntax and operational semantics of the language C0, extension by pointers (C0p) and scopes (C0b), a simple type system (C0t) and type safety 7. Testing and verification: functional correctness and specifications, failures, testing (the oracle problem, black-box testing, white-box testing and coverage, fuzzing), verification with Hoare logic, loop invariants, verification condition generation and mechanized verification 8. Object-oriented programming with Java: compilation, main method, and packages; types and reference types; classes; encapsulation; references, aliasing, and immutable objects; inheritance, subtyping, and dynamic dispatch; overriding and overloading methods; the Java Collections Framework; using object orientation properly; the expression problem and the visitor pattern; object-oriented programming in C 9. A simple compiler: overview of syntactic analysis, type checking, syntax-directed code generation from C0 to RISC-V as well as lectures specifically designed for the individual programming projects (e.g. algorithmic background such as Dijkstra’s algorithm for route planning or bounding volume hierarchies for ray tracing).",
+    "language": "en"
+  },
+  {
+    "name": "Systemarchitektur",
+    "cp": 9,
+    "area": "Systems",
+    "chair": "Prof. Dr. Jan Reineke",
+    "term": "summer",
+    "recommended_semester": 2,
+    "prerequisites": [
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Die Studierenden sollen die Funktionsweise und die wichtigsten Eigenschaften moderner Rechnerarchitekturen und Betriebssystemen kennenlernen.\nAußerdem sollen die Studierenden die der Implementierung solcher Systeme zugrundeliegenden Entwurfsprinzipien verstehen.\nInhalt\n1. Rechnerarchitektur\na. Boolesche Algebra und Schaltkreise\nb. Zahlendarstellungen und arithmetische Schaltkreise\nc. Befehlssatzarchitekturen\nd. Mikroarchitekturen, insbesondere der Entwurf eines einfachen Reduced Instruction\nSet Computers, sowie Techniken zur Leistungsoptimierung.\n2. Betriebssysteme\na. Virtualisierungsmechanismen\nb. Planungsalgorithmen\nc. Dateisysteme",
+    "description": "Architecture and design principles of modern computer hardware and operating systems. Topics: Boolean algebra and digital circuits, number representations and arithmetic circuits, instruction set architectures, microarchitecture and simple RISC processor design, performance optimization, virtualization mechanisms, CPU scheduling algorithms, and file systems.",
+    "language": "de"
+  },
+  {
+    "name": "Software Engineering Lab (Softwarepraktikum)",
+    "cp": 9,
+    "area": "Software Engineering",
+    "chair": "Prof. Dr. Sven Apel",
+    "term": "summer",
+    "recommended_semester": 2,
+    "prerequisites": [
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 2",
+        "type": "required"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [
+      "UML"
+    ],
+    "description_original": "Participants acquire the ability to solve complex software development problems individually and in teams.\nParticipants are aware of common problems and pitfalls of software development and know how to address them.\nParticipants are able to accomplish and coordinate software development tasks based on a set of given requirements. For\nthis purpose, they are able to select proper methods and techniques to minimize risks and maximize software quality.\nParticipants know about foundations and principles of software design, including cohesion, coupling, modularity, encapsulation, abstraction, and information hiding. They are acquainted with a whole array of design patterns, knowing their aim\nand individual strengths and weaknesses. They are able to apply design patterns beneficially and to judge and improve the\nquality of software designs.\nParticipants master fundamental techniques and tools for software testing, debugging, and version control.\nInhalt\n• Software design\n• Software testing\n• Team work\n• Debugging",
+    "description": "Participants acquire the ability to solve complex software development problems individually and in teams. Participants are aware of common problems and pitfalls of software development and know how to address them. Participants are able to accomplish and coordinate software development tasks based on a set of given requirements. For this purpose, they are able to select proper methods and techniques to minimize risks and maximize software quality. Participants know about foundations and principles of software design, including cohesion, coupling, modularity, encapsulation, abstraction, and information hiding. They are acquainted with a whole array of design patterns, knowing their aim and individual strengths and weaknesses. They are able to apply design patterns beneficially and to judge and improve the quality of software designs. Participants master fundamental techniques and tools for software testing, debugging, and version control. Topics: Software design; Software testing; Team work; Debugging",
+    "language": "en"
+  },
+  {
+    "name": "Proseminar Informatik",
+    "cp": 5,
+    "area": "Other",
+    "chair": "Studiendekan der Fakultät Mathematik und Informatik",
+    "term": "both",
+    "recommended_semester": 4,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Die Studierenden haben am Ende der Veranstaltung ein grundlegendes Verständnis aktueller oder fundamentaler Aspekte\neines spezifischen Teilbereiches der Informatik erlangt.\nSie haben insbesondere grundlegende Kompetenz im eigenständigen wissenschaftlichen Recherchieren, Einordnen, Zusammenfassen, Diskutieren, Kritisieren und Präsentieren von wissenschaftlichen Erkenntnissen gewonnen.\nIm Vergleich zum Seminar liegt der Fokus beim Proseminar auf der Aneignung der grundlegenden wissenschaftlichen Arbeitsweisen.\nInhalt\nUnter Anleitung werden folgende Punkte praktisch geübt:\n• Lesen und Verstehen wissenschaftlicher Arbeiten\n• Diskutieren der Arbeiten in der Gruppe\n• Analysieren, Zusammenfassen und Wiedergeben des spezifischen Themas\n• Präsentationstechnik\nSpezifische Vertiefung in Bezug auf das individuelle Thema des Seminars.\nDer typische Ablauf eines Proseminars ist üblicherweise wie folgt:\n• Vorbereitende Gespräche zur Themenauswahl\n• Regelmäßige Treffen mit Diskussion ausgewählter Beiträge\n• ggf. Bearbeitung eines themenbegleitenden Projekts\n• Vortrag und ggf. Ausarbeitung zu einem der Beiträge",
+    "description": "Introduction to independent academic research methods in a specific subfield of computer science. Under guidance, students practice reading and understanding scientific papers, group discussion, analyzing and summarizing technical topics, and delivering structured scientific presentations.",
+    "language": "de"
+  },
+  {
+    "name": "Seminar Informatik",
+    "cp": 7,
+    "area": "Other",
+    "chair": "Studiendekan der Fakultät Mathematik und Informatik",
+    "term": "both",
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Die Studierenden haben am Ende der Veranstaltung vor allem ein tiefes Verständnis aktueller oder fundamentaler Aspekte\neines spezifischen Teilbereiches der Informatik erlangt.\nSie haben weitere Kompetenz im eigenständigen wissenschaftlichen Recherchieren, Einordnen, Zusammenfassen, Diskutieren, Kritisieren und Präsentieren von wissenschaftlichen Erkenntnissen gewonnen.\nInhalt\nWeitgehend selbstständiges Erarbeiten des Seminarthemas:\n• Lesen und Verstehen wissenschaftlicher Arbeiten\n• Analyse und Bewertung wissenschaftlicher Aufsätze\n• Diskutieren der Arbeiten in der Gruppe\n• Analysieren, Zusammenfassen und Wiedergeben des spezifischen Themas\n• Erarbeiten gemeinsamer Standards für wissenschaftliches Arbeit\n• Präsentationstechnik\nSpezifische Vertiefung in Bezug auf das individuelle Thema des Seminars.\nDer typische Ablauf eines Seminars ist üblicherweise wie folgt:\n• Vorbereitende Gespräche zur Themenauswahl\n• Regelmäßige Treffen mit Diskussion ausgewählter Beiträge\n• ggf. Bearbeitung eines themenbegleitenden Projekts\n• Vortrag und ggf. Ausarbeitung zu einem der Beiträge",
+    "description": "Deep exploration of current or foundational research topics in a specific area of computer science. Students independently read, evaluate, and synthesize primary scientific literature, participate in peer discussions, apply academic writing standards, and give a technical presentation.",
+    "language": "de"
+  },
+  {
+    "name": "Algorithms and Data Structures",
+    "cp": 9,
+    "area": "Theory",
+    "chair": "Prof. Dr. Kurt Mehlhorn",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [
+      "C",
+      "C++",
+      "Java"
+    ],
+    "description_original": "The students know standard algorithms for typical problems in the area’s graphs, computational geometry, strings and optimization. Furthermore, they master a number of methods and data-structures to develop efficient algorithms and analyze\ntheir running times.\nInhalt\n• graph algorithms (shortest path, minimum spanning trees, maximal flows, matchings, etc.)\n• computational geometry (convex hull, Delaunay triangulation, Voronoi diagram, intersection of line segments, etc.)\n• strings (pattern matching, suffix trees, etc.)\n• generic methods of optimization (tabu search, simulated annealing, genetic algorithms, linear programming, branchand-bound, dynamic programming, approximation algorithms, etc.)\n• data-structures (Fibonacci heaps, radix heaps, hashing, randomized search trees, segment trees, etc.)\n• methods for analyzing algorithms (amortized analysis, average-case analysis, potential methods, etc.",
+    "description": "The students know standard algorithms for typical problems in the area’s graphs, computational geometry, strings and optimization. Furthermore, they master a number of methods and data-structures to develop efficient algorithms and analyze their running times. Topics: graph algorithms (shortest path, minimum spanning trees, maximal flows, matchings, etc.); computational geometry (convex hull, Delaunay triangulation, Voronoi diagram, intersection of line segments, etc.); strings (pattern matching, suffix trees, etc.); generic methods of optimization (tabu search, simulated annealing, genetic algorithms, linear programming, branchand-bound, dynamic programming, approximation algorithms, etc.); data-structures (Fibonacci heaps, radix heaps, hashing, randomized search trees, segment trees, etc.); methods for analyzing algorithms (amortized analysis, average-case analysis, potential methods, etc. Prerequisites note C, C++, or Java for graduate students.",
+    "language": "en"
+  },
+  {
+    "name": "Artificial Intelligence",
+    "cp": 9,
+    "area": "AI/ML",
+    "chair": "Prof. Dr. Jörg Hoffmann",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Elements of Machine Learning",
+        "type": "recommended"
+      },
+      {
+        "name": "Grundzüge von Algorithmen und Datenstrukturen",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Knowledge about basic methods in Artificial Intelligence\nInhalt\nSearch:\n• Uninformed- and informed search procedures\n• Monte-Carlo tree search\nPlanning:\n• Formalism and complexity\n• Critical-path heuristics\n• Delete relaxation heuristics\n• Abstraction heuristics\nMarkov decision processes:\n• Discounted reward and expected cost\n• Value iteration\n• Informed search\n• Reinforcement learning\nGames:\n• Adversarial search\n• Learning from self-play",
+    "description": "Knowledge about basic methods in Artificial Intelligence Topics: Search: Uninformed- and informed search procedures; Monte-Carlo tree search Planning: Formalism and complexity; Critical-path heuristics; Delete relaxation heuristics; Abstraction heuristics Markov decision processes: Discounted reward and expected cost; Value iteration; Informed search; Reinforcement learning Games: Adversarial search; Learning from self-play",
+    "language": "en"
+  },
+  {
+    "name": "Automated Reasoning",
+    "cp": 9,
+    "area": "Theory",
+    "chair": "Prof. Dr. Christoph Weidenbach",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Introduction to Computational Logic",
+        "type": "required"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "The goal of this course is to provide familiarity with logics, calculi, implementation techniques, and systems providing automated reasoning.\nInhalt\nPropositional Logic – CDCL, Superposition - Watched Literals\nFirst-Order Logic without Equality – (Ordered) Resolution,\nEquations with Variables – Completion, Termination\nFirst-Order Logic with Equality – Superposition (SUP) - Indexing",
+    "description": "The goal of this course is to provide familiarity with logics, calculi, implementation techniques, and systems providing automated reasoning. Topics: Propositional Logic – CDCL, Superposition - Watched Literals First-Order Logic without Equality – (Ordered) Resolution, Equations with Variables – Completion, Termination First-Order Logic with Equality – Superposition (SUP) - Indexing",
+    "language": "en"
+  },
+  {
+    "name": "Compiler Construction",
+    "cp": 9,
+    "area": "Systems",
+    "chair": "Prof. Dr. Sebastian Hack",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "The students learn, how a source program is lexically, syntactically, and semantically analyzed, and how they are translated\ninto semantically equivalent machine programs. They learn how to increase the efficiency by semantics-preserving transformations. They understand the automata-theoretic foundations of these tasks and learn, how to use the corresponding\ntools.\nInhalt\nLexical, syntactic, semantic analysis of source programs, code generation for abstract and real machines, efficiency-improving\nprogram transformations, foundations of program analysis.",
+    "description": "The students learn, how a source program is lexically, syntactically, and semantically analyzed, and how they are translated into semantically equivalent machine programs. They learn how to increase the efficiency by semantics-preserving transformations. They understand the automata-theoretic foundations of these tasks and learn, how to use the corresponding tools. Topics: Lexical, syntactic, semantic analysis of source programs, code generation for abstract and real machines, efficiency-improving program transformations, foundations of program analysis.",
+    "language": "en"
+  },
+  {
+    "name": "Complexity Theory",
+    "cp": 9,
+    "area": "Theory",
+    "chair": "Prof. Dr. Markus Bläser",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Grundzüge der Theoretischen Informatik",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "The aim of this lecture is to learn important concepts and methods of computational complexity theory. The student shall be\nenabled to understand recent topics and results in computational complexity theory.\nInhalt\nRelation among resources like time, space, determinism, nondeterminism, complexity classes, reduction and completeness,\ncircuits and nonuniform complexity classes, logarithmic space and parallel complexity classes, Immerman-Szelepcsenyi theorem, polynomial time hierarchy, relativization, parity and the polynomial methods, Valiant-Vazirani theorem, counting problems and classes, Toda’s theorem, probabilistic computations, isolation lemma and parallel algorithms for matching, circuit\nidentity testing, graph isomorphism and interactive proofs.",
+    "description": "The aim of this lecture is to learn important concepts and methods of computational complexity theory. The student shall be enabled to understand recent topics and results in computational complexity theory. Topics: Relation among resources like time, space, determinism, nondeterminism, complexity classes, reduction and completeness, circuits and nonuniform complexity classes, logarithmic space and parallel complexity classes, Immerman-Szelepcsenyi theorem, polynomial time hierarchy, relativization, parity and the polynomial methods, Valiant-Vazirani theorem, counting problems and classes, Toda’s theorem, probabilistic computations, isolation lemma and parallel algorithms for matching, circuit identity testing, graph isomorphism and interactive proofs.",
+    "language": "en"
+  },
+  {
+    "name": "Computer Algebra",
+    "cp": 9,
+    "area": "Math",
+    "chair": "Prof. Dr. Frank-Olaf Schreyer",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Solving problems occuring in computer algebra praxis\nThe theory behind algorithms\nInhalt\nArithmetic and algebraic systems of equations in geometry, engineering and natural sciences\n• integer and modular arithmetics, prime number tests\n• polynomal arithmetics and factorization\n• fast Fourier-transformation, modular algorithms\n• resultants, Gröbnerbasen\n• homotopy methods for numerical solving\n• real solutions, Sturm chains and other rules for algebraic signs Arithmetic and algebraic systems of equations in geometry, engineering and natural sciences\n• integer and modular arithmetics, prime number tests\n• polynomal arithmetics and factorization\n• fast Fourier-transformation, modular algorithms\n• resultants, Gröbnerbasen\n• homotopy methods for numerical solving\n• real solutions, Sturm chains and other rules for algebraic signs",
+    "description": "Solving problems occuring in computer algebra praxis The theory behind algorithms Topics: Arithmetic and algebraic systems of equations in geometry, engineering and natural sciences; integer and modular arithmetics, prime number tests; polynomal arithmetics and factorization; fast Fourier-transformation, modular algorithms; resultants, Gröbnerbasen; homotopy methods for numerical solving; real solutions, Sturm chains and other rules for algebraic signs Arithmetic and algebraic systems of equations in geometry, engineering and natural sciences; integer and modular arithmetics, prime number tests; polynomal arithmetics and factorization; fast Fourier-transformation, modular algorithms; resultants, Gröbnerbasen; homotopy methods for numerical solving; real solutions, Sturm chains and other rules for algebraic signs",
+    "language": "en"
+  },
+  {
+    "name": "Computer Graphics",
+    "cp": 9,
+    "area": "Other",
+    "chair": "Prof. Dr. Philipp Slusallek",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [
+      "OpenGL",
+      "GLSL"
+    ],
+    "languages_used": [
+      "OpenGL",
+      "GLSL"
+    ],
+    "description_original": "This course provides the theoretical and practical foundation for computer graphics. It gives a wide overview of topics, techniques, and approaches used in various aspects of computer graphics but has some focus on image synthesis or rendering.\nThe first part of the course uses ray tracing as a driving applications to discuss core topics of computer graphics, from vector\nalgebra all the way to sampling theory, the human visual system, sampling theory, and spline curves and surfaces. A second\npart then uses rasterization approach as a driving example, introducing the camera transformation, clipping, the OpenGL API\nand shading langue, plus advanced techniques.\nAs part of the practical exercises the students incrementally build their own ray tracing system. Once the basics have been\ncovered, the students participate in a rendering competition. Here they can implement their favorite advanced algorithm\nand are asked to generate a high-quality rendered image that shows their techniques in action.\nInhalt\n• Introduction\n• Overview of Ray Tracing and Intersection Methods\n• Spatial Index Structures\n• Vector Algebra, Homogeneous Coordinates, and Transformations\n• Light Transport Theory, Rendering Equation\n• BRDF, Materials Models, and Shading\n• Texturing Methods\n• Spectral Analysis, Sampling Theory\n• Filtering and Anti-Aliasing Methods\n• Recursive Ray Tracing & Distribution Ray-Tracing\n• Human Visual System & Color Models\n• Spline Curves and Surfaces\n• Camera Transformations & Clipping\n• Rasterization Pipeline\n• OpenGL API & GLSL Shading\n• Volume Rendering (opt.)",
+    "description": "This course provides the theoretical and practical foundation for computer graphics. It gives a wide overview of topics, techniques, and approaches used in various aspects of computer graphics but has some focus on image synthesis or rendering. The first part of the course uses ray tracing as a driving applications to discuss core topics of computer graphics, from vector algebra all the way to sampling theory, the human visual system, sampling theory, and spline curves and surfaces. A second part then uses rasterization approach as a driving example, introducing the camera transformation, clipping, the OpenGL API and shading langue, plus advanced techniques. As part of the practical exercises the students incrementally build their own ray tracing system. Once the basics have been covered, the students participate in a rendering competition. Here they can implement their favorite advanced algorithm and are asked to generate a high-quality rendered image that shows their techniques in action. Topics: Introduction; Overview of Ray Tracing and Intersection Methods; Spatial Index Structures; Vector Algebra, Homogeneous Coordinates, and Transformations; Light Transport Theory, Rendering Equation; BRDF, Materials Models, and Shading; Texturing Methods; Spectral Analysis, Sampling Theory; Filtering and Anti-Aliasing Methods; Recursive Ray Tracing & Distribution Ray-Tracing; Human Visual System & Color Models; Spline Curves and Surfaces; Camera Transformations & Clipping; Rasterization Pipeline; OpenGL API & GLSL Shading; Volume Rendering (opt.)",
+    "language": "en"
+  },
+  {
+    "name": "Continuous Optimization",
+    "cp": 9,
+    "area": "Math",
+    "chair": "Prof. Dr. Peter Ochs",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 3",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "After taking this course, students will have an overview of classical optimization methods and analysis tools for continuous\noptimization problems, which allows them to model and solve practical problems. Moreover, in the tutorials, some experience will be gained to implement and numerically solve practical problems.\nInhalt\n1. Introduction\n• Mathematical Optimization\n• Applications\n• Performance of Numerical Methods\n• Existence of a Solution\n• The Class of Convex Optimization Problems\n2. Unconstrained Optimization\n• Optimality Conditions\n• Descent Methods\n• Gradient Descent Method\n• Conjugate Gradient Method\n• Newton’s Method\n• Quasi-Newton Methods\n• Gauss-Newton Method\n• Computing Derivatives\n3. Constrained Optimization\n• Motivation\n• Optimality Conditions for Constrained Problems\n• Method of Feasible Directions\n• Linear Programming\n• Quadratic Programming\n• Sequential Quadratic Programming (SQP)\n• Penalty and Barrier Methods",
+    "description": "After taking this course, students will have an overview of classical optimization methods and analysis tools for continuous optimization problems, which allows them to model and solve practical problems. Moreover, in the tutorials, some experience will be gained to implement and numerically solve practical problems. Topics: 1. Introduction; Mathematical Optimization; Applications; Performance of Numerical Methods; Existence of a Solution; The Class of Convex Optimization Problems 2. Unconstrained Optimization; Optimality Conditions; Descent Methods; Gradient Descent Method; Conjugate Gradient Method; Newton’s Method; Quasi-Newton Methods; Gauss-Newton Method; Computing Derivatives 3. Constrained Optimization; Motivation; Optimality Conditions for Constrained Problems; Method of Feasible Directions; Linear Programming; Quadratic Programming; Sequential Quadratic Programming (SQP); Penalty and Barrier Methods",
+    "language": "en"
+  },
+  {
+    "name": "Convex Analysis and Optimization",
+    "cp": 9,
+    "area": "Math",
+    "chair": "Prof. Dr. Peter Ochs",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 3",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [
+      "Python"
+    ],
+    "description_original": "After taking the course, students know about the most relevant concepts of convex analysis and convex optimization. They\nare able to read and understand related scientific literature. Moreover, they can rate the difficulty of convex optimization\nproblems arising in applications in machine learning or computer vision and select an efficient algorithm accordingly. Moreover, they develop basic skills in solving practical problems with Python.\nInhalt\n1. Introduction\n• Introduction\n• Applications\n2. Convex Geometry\n• Foundations\n• Convex Feasibility Problems\n3. Convex Analysis Background\n• Preliminaries\n• Convex Functions\n4. Smooth Convex Optimization\n• Optimality Conditions\n• Gradient Descent Method\n• Lower complexity bounds\n• Accelerated and Inertial Algorithms\n5. Non-smooth Convex Analysis\n• Continuity of Convex Functions\n• Convexity from Epigraphical Operations\n• The Subdifferential\n6. Non-smooth Convex Optimization\n• Fermat’s Rule\n• Duality in Optimization and Primal / Dual Problems\n• Algorithms\n• Lower complexity bounds\n• Saddle Point Problems",
+    "description": "After taking the course, students know about the most relevant concepts of convex analysis and convex optimization. They are able to read and understand related scientific literature. Moreover, they can rate the difficulty of convex optimization problems arising in applications in machine learning or computer vision and select an efficient algorithm accordingly. Moreover, they develop basic skills in solving practical problems with Python. Topics: 1. Introduction; Introduction; Applications 2. Convex Geometry; Foundations; Convex Feasibility Problems 3. Convex Analysis Background; Preliminaries; Convex Functions 4. Smooth Convex Optimization; Optimality Conditions; Gradient Descent Method; Lower complexity bounds; Accelerated and Inertial Algorithms 5. Non-smooth Convex Analysis; Continuity of Convex Functions; Convexity from Epigraphical Operations; The Subdifferential 6. Non-smooth Convex Optimization; Fermat’s Rule; Duality in Optimization and Primal / Dual Problems; Algorithms; Lower complexity bounds; Saddle Point Problems",
+    "language": "en"
+  },
+  {
+    "name": "Cryptography",
+    "cp": 9,
+    "area": "Security",
+    "chair": "Dr. Nico Döttling",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "The students will acquire a comprehensive knowledge of the basic concepts of cryptography and formal definitions. They\nwill be able to prove the security of basic techniques.\nInhalt\n• Symmetric and asymmetric encryption\n• Digital signatures and message authentication codes\n• Information theoretic and complexity theoretic definitions of security, cryptographic reduction proofs\n• Cryptographic models, e.g. random oracle model\n• Cryptographic primitives, e.g. trapdoor-one-way functions, pseudo random generators, etc.\n• Cryptography in practice (standards, products)\n• Selected topics from current research",
+    "description": "The students will acquire a comprehensive knowledge of the basic concepts of cryptography and formal definitions. They will be able to prove the security of basic techniques. Topics: Symmetric and asymmetric encryption; Digital signatures and message authentication codes; Information theoretic and complexity theoretic definitions of security, cryptographic reduction proofs; Cryptographic models, e.g. random oracle model; Cryptographic primitives, e.g. trapdoor-one-way functions, pseudo random generators, etc.; Cryptography in practice (standards, products); Selected topics from current research",
+    "language": "en"
+  },
+  {
+    "name": "Cyber-Physical Systems",
+    "cp": 9,
+    "area": "Systems",
+    "chair": "Prof. Dr. Martina Maggio",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "By completing the Cyber-Physical Systems course, students will acquire the ability to model, analyze, control, and implement\nembedded systems that interact with the physical world, equipping them to design reliable and efficient systems for a variety\nof applications in modern technology.\nInhalt\nCyber-Physical Systems are embedded systems that integrate computation with physical processes. These systems are ubiquitous in our daily lives, powering technologies such as smart watches, household appliances, mobile phones, and automotive control systems. In fact, the majority of modern computing devices are embedded systems, with an estimated 98% of\nnew CPUs being embedded in larger systems.\nThis course provides a comprehensive foundation for understanding, designing, and programming cyber-physical systems,\nemphasizing their theoretical and practical aspects. It is structured into three interconnected parts:\n1. Models: Students will learn how to represent the physical systems that embedded systems interact with, exploring\ndynamical systems in both continuous and discrete time. Additionally, the course will briefly introduce more advanced\nmodels, which combine discrete state systems with dynamical systems.\n2. Control: This module focuses on principles for modifying the behavior of physical systems through computation. Students will study and apply control techniques such as state feedback and PID control, learning how these methods\ninfluence the interaction between embedded systems and their environments.\n3. Implementation: The final course part addresses practical challenges in embedded systems programming. Topics include scheduling, communication, and fault tolerance. This ensures that students are equipped to implement robust\nand efficient embedded systems in real-world scenarios.\nBy the end of this course, students will possess the skills needed to design and implement cyber-physical systems that meet\nspecific functional and performance requirements, preparing them for roles in cutting-edge industries where embedded systems play a critical role, such as the automotive industry and for research in the cyber-physical systems domain.",
+    "description": "By completing the Cyber-Physical Systems course, students will acquire the ability to model, analyze, control, and implement embedded systems that interact with the physical world, equipping them to design reliable and efficient systems for a variety of applications in modern technology. Topics: Cyber-Physical Systems are embedded systems that integrate computation with physical processes. These systems are ubiquitous in our daily lives, powering technologies such as smart watches, household appliances, mobile phones, and automotive control systems. In fact, the majority of modern computing devices are embedded systems, with an estimated 98% of new CPUs being embedded in larger systems. This course provides a comprehensive foundation for understanding, designing, and programming cyber-physical systems, emphasizing their theoretical and practical aspects. It is structured into three interconnected parts: 1. Models: Students will learn how to represent the physical systems that embedded systems interact with, exploring dynamical systems in both continuous and discrete time. Additionally, the course will briefly introduce more advanced models, which combine discrete state systems with dynamical systems. 2. Control: This module focuses on principles for modifying the behavior of physical systems through computation. Students will study and apply control techniques such as state feedback and PID control, learning how these methods influence the interaction between embedded systems and their environments. 3. Implementation: The final course part addresses practical challenges in embedded systems programming. Topics include scheduling, communication, and fault tolerance. This ensures that students are equipped to implement robust and efficient embedded systems in real-world scenarios. By the end of this course, students will possess the skills needed to design and implement cyber-physical systems that meet specific functional and performance requirements, preparing them for roles in cutting-edge industries where embedded systems play a critical role, such as the automotive industry and for research in the cyber-physical systems domain.",
+    "language": "en"
+  },
+  {
+    "name": "Data Networks",
+    "cp": 9,
+    "area": "Systems",
+    "chair": "Prof. Dr.-Ing. Holger Hermanns",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "After taking the course students have\n• a thorough knowledge regarding the basic principles of communication networks,\n• the fundamentals of protocols and concepts of protocol,\n• Insights into fundamental motivations of different pragmatics of current network solutions,\n• Introduction to practical aspects of data networks focusing on internet protocol hierarchies\nInhalt\nIntroduction and overview\nCross section:\n• Stochastic Processes, Markov models,\n• Fundamentals of data network performance assessment\n• Principles of reliable data transfer\n• Protokols and their elementary parts\n• Graphs and Graphalgorithms (maximal flow, spanning tree)\n• Application layer:\n• Services and protocols\n• FTP, Telnet\n• Electronic Mail (Basics and Principles, SMTP, POP3, ..)\n• World Wide Web (History, HTTP, HTML)\n• Transport Layer:\n• Services and protocols\n• Addressing\n• Connections and ports\n• Flow control\n• QoS\n• Transport Protocols (UDP, TCP, SCTP, Ports)\n• Network layer:\n• Services and protocols\n• Routing algorithms\n• Congestion Control\n• Addressing\n• Internet protocol (IP)\n• Data link layer:\n• Services and protocols\n• Medium access protocols: Aloha, CSMA (-CD/CA), Token passing\n• Error correcting codes\n• Flow control\n• Applications: LAN, Ethernet, Token Architectures, WLAN, ATM\n• Physical layer\n• Peer-to-Peer and Ad-hoc Networking Principles",
+    "description": "After taking the course students have a thorough knowledge regarding the basic principles of communication networks,; the fundamentals of protocols and concepts of protocol,; Insights into fundamental motivations of different pragmatics of current network solutions,; Introduction to practical aspects of data networks focusing on internet protocol hierarchies Topics: Introduction and overview Cross section: Stochastic Processes, Markov models,; Fundamentals of data network performance assessment; Principles of reliable data transfer; Protokols and their elementary parts; Graphs and Graphalgorithms (maximal flow, spanning tree); Application layer: Services and protocols; FTP, Telnet; Electronic Mail (Basics and Principles, SMTP, POP3,..); World Wide Web (History, HTTP, HTML); Transport Layer: Services and protocols; Addressing; Connections and ports; Flow control; QoS; Transport Protocols (UDP, TCP, SCTP, Ports); Network layer: Services and protocols; Routing algorithms; Congestion Control; Addressing; Internet protocol (IP); Data link layer: Services and protocols; Medium access protocols: Aloha, CSMA (-CD/CA), Token passing; Error correcting codes; Flow control; Applications: LAN, Ethernet, Token Architectures, WLAN, ATM; Physical layer; Peer-to-Peer and Ad-hoc Networking Principles",
+    "language": "en"
+  },
+  {
+    "name": "Database Systems",
+    "cp": 9,
+    "area": "Systems",
+    "chair": "Prof. Dr. Jens Dittrich",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Big Data Engineering",
+        "type": "recommended"
+      },
+      {
+        "name": "Grundzüge von Algorithmen und Datenstrukturen",
+        "type": "recommended"
+      },
+      {
+        "name": "Nebenläufige Programmierung",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [
+      "SQL",
+      "Java",
+      "C++",
+      "MapReduce",
+      "Hadoop",
+      "NoSQL"
+    ],
+    "description_original": "Database systems are the backbone of most modern information systems and a core technology without which today’s economy – as well as many other aspects of our lifes – would be impossible in their present forms. The course teaches the architectural and algorithmic foundations of modern database management systems (DBMS), focussing on database systems\ninternals rather than applications. Emphasis is made on robust and time-tested techniques that have led databases to be considered a mature technology and one of the greatest success stories in computer science. At the same time, opportunities for\nexciting research in this field will be pointed out.\nIn the exercise part of the course, important components of a DBMS will be treated and where possible implemented and\ntheir performance evaluated. The goal this is to work with the techniques introduced in the lecture and to understand them\nand their practical implications to a depth that would not be attainable by purely theoretical study.\nInhalt\nThe course ”Database Systems” will introduce students to the internal workings of a DBMS, in particular:\n• storage media (disk, flash, main memory, caches, and any other future storage medium)\n• data managing architectures (DBMS, streams, file systems, clouds, appliances)\n• storage management (DB-file systems, raw devices, write-strategies, differential files, buffer management)\n• data layouts (horizontal and vertical partitioning, columns, hybrid mappings, compression, defragmentation)\n• indexing (one- and multidimensional, tree-structured, hash-, partition-based, bulk-loading and external sorting, differential indexing, read- and write-optimized indexing, data warehouse indexing, main-memory indexes, sparse and\ndense, direct and indirect, clustered and unclustered, main memory versus disk and/or flash-based)\n• processing models (operator model, pipeline models, push and pull, block-based iteration, vectorization, query compilation)\n• processing implementations (join algorithms for relational data, grouping and early aggregation, filtering)\n• query processing (scanning, plan computation, SIMD)\n• query optimization (query rewrite, cost models, cost-based optimization, join order, join graph, plan enumeration)\n• data recovery (single versus multiple instance, logging, ARIES)\n• parallelization of data and queries (horizontal and vertical partitioning, shared-nothing, replication, distributed query\nprocessing, NoSQL, MapReduce, Hadoop and/or similar and/or future systems)\n• read-optimized system concepts (search engines, data warehouses, OLAP)\n• write-optimized system concepts (OLTP, streaming data)\n• management of geographical data (GIS, google maps and similar tools)\n• main-memory techniques",
+    "description": "Database systems are the backbone of most modern information systems and a core technology without which today’s economy – as well as many other aspects of our lifes – would be impossible in their present forms. The course teaches the architectural and algorithmic foundations of modern database management systems (DBMS), focussing on database systems internals rather than applications. Emphasis is made on robust and time-tested techniques that have led databases to be considered a mature technology and one of the greatest success stories in computer science. At the same time, opportunities for exciting research in this field will be pointed out. In the exercise part of the course, important components of a DBMS will be treated and where possible implemented and their performance evaluated. The goal this is to work with the techniques introduced in the lecture and to understand them and their practical implications to a depth that would not be attainable by purely theoretical study. Topics: The course ”Database Systems” will introduce students to the internal workings of a DBMS, in particular: storage media (disk, flash, main memory, caches, and any other future storage medium); data managing architectures (DBMS, streams, file systems, clouds, appliances); storage management (DB-file systems, raw devices, write-strategies, differential files, buffer management); data layouts (horizontal and vertical partitioning, columns, hybrid mappings, compression, defragmentation); indexing (one- and multidimensional, tree-structured, hash-, partition-based, bulk-loading and external sorting, differential indexing, read- and write-optimized indexing, data warehouse indexing, main-memory indexes, sparse and dense, direct and indirect, clustered and unclustered, main memory versus disk and/or flash-based); processing models (operator model, pipeline models, push and pull, block-based iteration, vectorization, query compilation); processing implementations (join algorithms for relational data, grouping and early aggregation, filtering); query processing (scanning, plan computation, SIMD); query optimization (query rewrite, cost models, cost-based optimization, join order, join graph, plan enumeration); data recovery (single versus multiple instance, logging, ARIES); parallelization of data and queries (horizontal and vertical partitioning, shared-nothing, replication, distributed query processing, NoSQL, MapReduce, Hadoop and/or similar and/or future systems); read-optimized system concepts (search engines, data warehouses, OLAP); write-optimized system concepts (OLTP, streaming data); management of geographical data (GIS, google maps and similar tools); main-memory techniques. Prerequisites/projects assume SQL and programming skills in Java and/or C++.",
+    "language": "en"
+  },
+  {
+    "name": "Digital Transmission & Signal Processing",
+    "cp": 9,
+    "area": "Systems",
+    "chair": "Prof. Dr.-Ing. Thorsten Herfet",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Digital Signal Transmission and Signal Processing refreshes the foundation laid in ”Signals and Systems” [Modulkennung].\nIncluding, however, the respective basics so that the various facets of the introductory study period (Bachelor in Computer\nScience, Vordiplom Computer- und Kommunikationstechnik, Elektrotechnik or Mechatronik) and the potential main study\nperiod (Master in Computer Science, Diplom-Ingenieur Computer- und Kommunikationstechnik or Mechatronik) will be paid\nrespect to.\nInhalt\nAs the basic principle, the course will give an introduction into the various building blocks that modern telecommunication\nsystems do incorporate. Sources, sinks, source and channel coding, modulation and multiplexing are the major keywords,\nbut we will also deal with dedicated pieces like A/D- and D/A-converters and quantizers in a little bit more depth.\nThe course will refresh the basic transformations (Fourier, Laplace) that give access to system analysis in the frequency domain, it will introduce derived transformations (z, Hilbert) for the analysis of discrete systems and modulation schemes and\nit will briefly introduce algebra on finite fields to systematically deal with error correction schemes that play an important\nrole in modern communication systems.",
+    "description": "Digital Signal Transmission and Signal Processing refreshes the foundation laid in ”Signals and Systems” [Modulkennung]. Including, however, the respective basics so that the various facets of the introductory study period (Bachelor in Computer Science, Vordiplom Computer- und Kommunikationstechnik, Elektrotechnik or Mechatronik) and the potential main study period (Master in Computer Science, Diplom-Ingenieur Computer- und Kommunikationstechnik or Mechatronik) will be paid respect to. Topics: As the basic principle, the course will give an introduction into the various building blocks that modern telecommunication systems do incorporate. Sources, sinks, source and channel coding, modulation and multiplexing are the major keywords, but we will also deal with dedicated pieces like A/D- and D/A-converters and quantizers in a little bit more depth. The course will refresh the basic transformations (Fourier, Laplace) that give access to system analysis in the frequency domain, it will introduce derived transformations (z, Hilbert) for the analysis of discrete systems and modulation schemes and it will briefly introduce algebra on finite fields to systematically deal with error correction schemes that play an important role in modern communication systems.",
+    "language": "en"
+  },
+  {
+    "name": "Distributed Systems",
+    "cp": 9,
+    "area": "Systems",
+    "chair": "Prof. Peter Druschel, Ph.D.",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Nebenläufige Programmierung",
+        "type": "required"
+      },
+      {
+        "name": "Operating Systems",
+        "type": "required"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Introduction to the principles, design, and implementation of distributed systems.\nInhalt\n• Communication: Remote procedure call, distributed objects, event notification, Inhalt dissemination, group communication, epidemic protocols.\n• Distributed storage systems: Caching, logging, recovery, leases.\n• Naming. Scalable name resolution.\n• Synchronization: Clock synchronization, logical clocks, vector clocks, distributed snapshots.\n• Fault tolerance: Replication protocols, consistency models, consistency versus availability trade-offs, state machine\nreplication, consensus, Paxos, PBFT.\n• Peer-to-peer systems: consistent hashing, self-organization, incentives, distributed hash tables, Inhalt distribution networks.\n• Data centers. Architecture and infrastructure, distributed programming, energy efficiency.",
+    "description": "Introduction to the principles, design, and implementation of distributed systems. Topics: Communication: Remote procedure call, distributed objects, event notification, Topics: dissemination, group communication, epidemic protocols.; Distributed storage systems: Caching, logging, recovery, leases.; Naming. Scalable name resolution.; Synchronization: Clock synchronization, logical clocks, vector clocks, distributed snapshots.; Fault tolerance: Replication protocols, consistency models, consistency versus availability trade-offs, state machine replication, consensus, Paxos, PBFT.; Peer-to-peer systems: consistent hashing, self-organization, incentives, distributed hash tables, Topics: distribution networks.; Data centers. Architecture and infrastructure, distributed programming, energy efficiency.",
+    "language": "en"
+  },
+  {
+    "name": "Geometric Modelling",
+    "cp": 9,
+    "area": "Other",
+    "chair": "Prof. Dr. Hans-Peter Seidel",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Gaining knowledge of the theoretical aspect of geometric modelling problems, and the practical solutions used for modelling\nand manipulating curves and surfaces on a computer. From a broader perspective: Learning how to represent and interact\nwith geometric models in a discretized, digital form (geometric representations by functions and samples; design of linear\nfunction spaces; finding “good” functions with respect to a geometric modelling task in such spaces).\nInhalt\n• Differential geometry Fundamentals\n• Interpolation and Approximation\n• Polynomial Curves\n• Bezier and Rational Bezier Curves\n• B-splines, NURBS\n• Spline Surfaces\n• Subdivision and Multiresolution Modelling\n• Mesh processing\n• Approximation of differential operators\n• Shape Analysis and Geometry Processing",
+    "description": "Gaining knowledge of the theoretical aspect of geometric modelling problems, and the practical solutions used for modelling and manipulating curves and surfaces on a computer. From a broader perspective: Learning how to represent and interact with geometric models in a discretized, digital form (geometric representations by functions and samples; design of linear function spaces; finding “good” functions with respect to a geometric modelling task in such spaces). Topics: Differential geometry Fundamentals; Interpolation and Approximation; Polynomial Curves; Bezier and Rational Bezier Curves; B-splines, NURBS; Spline Surfaces; Subdivision and Multiresolution Modelling; Mesh processing; Approximation of differential operators; Shape Analysis and Geometry Processing",
+    "language": "en"
+  },
+  {
+    "name": "Human Computer Interaction",
+    "cp": 9,
+    "area": "Other",
+    "chair": "Prof. Dr. Jürgen Steimle",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Programming 1",
+        "type": "required"
+      },
+      {
+        "name": "Programming 2",
+        "type": "required"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "This course teaches the theoretical and practical foundations for human computer interaction. It covers a wide overview of\ntopics, techniques and approaches used for the design and evaluation of modern user interfaces.\nThe course covers the principles that underlie successful user interfaces, provides an overview of input and output devices\nand user interface types, and familiarizes students with the methods for designing and evaluating user interfaces. Students\nlearn to critically assess user interfaces, to design user interfaces themselves, and to evaluate them in empirical studies.\nInhalt\n• Fundamentals of human-computer interaction\n• User interface paradigms, input and output devices\n• Desktop & graphical user interfaces\n• Mobile user interfaces\n• Natural user interfaces\n• User-centered interaction design\n• Design principles and guidelines\n• Prototyping",
+    "description": "This course teaches the theoretical and practical foundations for human computer interaction. It covers a wide overview of topics, techniques and approaches used for the design and evaluation of modern user interfaces. The course covers the principles that underlie successful user interfaces, provides an overview of input and output devices and user interface types, and familiarizes students with the methods for designing and evaluating user interfaces. Students learn to critically assess user interfaces, to design user interfaces themselves, and to evaluate them in empirical studies. Topics: Fundamentals of human-computer interaction; User interface paradigms, input and output devices; Desktop & graphical user interfaces; Mobile user interfaces; Natural user interfaces; User-centered interaction design; Design principles and guidelines; Prototyping",
+    "language": "en"
+  },
+  {
+    "name": "Image Processing and Computer Vision",
+    "cp": 9,
+    "area": "AI/ML",
+    "chair": "Prof. Dr. Joachim Weickert",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Mathematik für Informatiker 3",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [
+      "C"
+    ],
+    "description_original": "Broad introduction to mathematical methods in image processing and computer vision. The lecture qualifies students for a\nbachelor thesis in this field. Together with the completion of advanced or specialised lectures (9 credits at least) it is the basis\nfor a master thesis in this field.\nInhalt\nInhalt\n1. Basics\n1.1 Image Types and Discretisation\n1.2 Degradations in Digital Images\n2. Colour Perception and Colour Spaces\n3. Image Transformations\n3.1 Continuous Fourier Transform\n3.2 Discrete Fourier Transform\n3.3 Image Pyramids\n3.4 Wavelet Transform\n4. Image Compression\n5. Image Interpolation\n6. Image Enhancement\n6.1 Point Operations\n6.2 Linear Filtering and Feature Detection\n6.3 Morphology and Median Filters\n6.3 Wavelet Shrinkage, Bilateral Filters, NL Means\n6.5 Diffusion Filtering\n6.6 Variational Methods\n6.7 Deconvolution Methods\n7. Texture Analysis\n8. Segmentation\n8.1 Classical Methods\n8.2 Variational Methods\n9. Image Sequence Analysis\n9.1 Local Methods\n9.2 Variational Methods\n10. 3-D Reconstruction\n10.1 Camera Geometry\n10.2 Stereo\n10.3 Shape-from-Shading\n11. Object Recognition\n11.1 Hough Transform\n11.2 Invariants\n11.3 Eigenspace Methods",
+    "description": "Broad introduction to mathematical methods in image processing and computer vision. The lecture qualifies students for a bachelor thesis in this field. Together with the completion of advanced or specialised lectures (9 credits at least) it is the basis for a master thesis in this field. Topics: 1. Basics 1.1 Image Types and Discretisation 1.2 Degradations in Digital Images 2. Colour Perception and Colour Spaces 3. Image Transformations 3.1 Continuous Fourier Transform 3.2 Discrete Fourier Transform 3.3 Image Pyramids 3.4 Wavelet Transform 4. Image Compression 5. Image Interpolation 6. Image Enhancement 6.1 Point Operations 6.2 Linear Filtering and Feature Detection 6.3 Morphology and Median Filters 6.3 Wavelet Shrinkage, Bilateral Filters, NL Means 6.5 Diffusion Filtering 6.6 Variational Methods 6.7 Deconvolution Methods 7. Texture Analysis 8. Segmentation 8.1 Classical Methods 8.2 Variational Methods 9. Image Sequence Analysis 9.1 Local Methods 9.2 Variational Methods 10. 3-D Reconstruction 10.1 Camera Geometry 10.2 Stereo 10.3 Shape-from-Shading 11. Object Recognition 11.1 Hough Transform 11.2 Invariants 11.3 Eigenspace Methods. Prerequisites note elementary programming knowledge in C.",
+    "language": "en"
+  },
+  {
+    "name": "Information Retrieval and Data Mining",
+    "cp": 9,
+    "area": "AI/ML",
+    "chair": "Prof. Dr. Gerhard Weikum",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "The lecture teaches models and algorithms that form the basis for search engines and for data mining and data analysis tools.\nInhalt\nInformation Retrieval (IR) and Data Mining (DM) are methodologies for organizing, searching and analyzing digital Inhalts\nfrom the web, social media and enterprises as well as multivariate datasets in these contexts. IR models and algorithms\ninclude text indexing, query processing, search result ranking, and information extraction for semantic search. DM models\nand algorithms include pattern mining, rule mining, classification and recommendation. Both fields build on mathematical\nfoundations from the areas of linear algebra, graph theory, and probability and statistics.",
+    "description": "The lecture teaches models and algorithms that form the basis for search engines and for data mining and data analysis tools. Topics: Information Retrieval (IR) and Data Mining (DM) are methodologies for organizing, searching and analyzing digital Topics: s from the web, social media and enterprises as well as multivariate datasets in these contexts. IR models and algorithms include text indexing, query processing, search result ranking, and information extraction for semantic search. DM models and algorithms include pattern mining, rule mining, classification and recommendation. Both fields build on mathematical foundations from the areas of linear algebra, graph theory, and probability and statistics.",
+    "language": "en"
+  },
+  {
+    "name": "Introduction to Computational Logic",
+    "cp": 9,
+    "area": "Theory",
+    "chair": "Prof. Dr. Gert Smolka",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "• structure of logic languages based on type theory\n• distinction notation / syntax / semantics\n• structure and formal representation of mathematical statements\n• structure and formal representation of proofs (equational and natural deduction)\n• solving Boolean equations\n• proving formulas with quantifiers\n• implementing syntax and deduction\nInhalt\nType Theory:\n• functional representation of mathematical statements\n• simply typed lambda calculus, De Bruijn representation and substitution, normalization, elimination of lambdas\n• Interpretations and semantic consequence\n• Equational deduction, soundness and completeness\n• Propositional Logic\n• Boolean Axioms, completeness for 2-valued interpretation\n• resolution of Boolean equations, canonical forms based on decision trees and resolution\nPredicate Logic (higher-order):\n• quantifier axioms\n• natural deduction\n• prenex and Skolem forms",
+    "description": "structure of logic languages based on type theory; distinction notation / syntax / semantics; structure and formal representation of mathematical statements; structure and formal representation of proofs (equational and natural deduction); solving Boolean equations; proving formulas with quantifiers; implementing syntax and deduction Topics: Type Theory: functional representation of mathematical statements; simply typed lambda calculus, De Bruijn representation and substitution, normalization, elimination of lambdas; Interpretations and semantic consequence; Equational deduction, soundness and completeness; Propositional Logic; Boolean Axioms, completeness for 2-valued interpretation; resolution of Boolean equations, canonical forms based on decision trees and resolution Predicate Logic (higher-order): quantifier axioms; natural deduction; prenex and Skolem forms",
+    "language": "en"
+  },
+  {
+    "name": "Machine Learning",
+    "cp": 9,
+    "area": "AI/ML",
+    "chair": "Prof. Dr. Isabel Valera",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "The lecture gives a broad introduction into machine learning methods. After the lecture the students should be able to solve\nand analyze learning problems.\nInhalt\n• Bayesian decision theory\n• Linear classification and regression\n• Kernel methods\n• Bayesian learning\n• Semi-supervised learning\n• Unsupervised learning\n• Model selection and evaluation of learning methods\n• Statistical learning theory\n• Other current research topics",
+    "description": "The lecture gives a broad introduction into machine learning methods. After the lecture the students should be able to solve and analyze learning problems. Topics: Bayesian decision theory; Linear classification and regression; Kernel methods; Bayesian learning; Semi-supervised learning; Unsupervised learning; Model selection and evaluation of learning methods; Statistical learning theory; Other current research topics",
+    "language": "en"
+  },
+  {
+    "name": "Operating Systems",
+    "cp": 9,
+    "area": "Systems",
+    "chair": "Prof. Peter Druschel, Ph.D.",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Introduction to the principles, design, and implementation of operating systems\nInhalt\nProcess management:\n• Threads and processes, synchronization\n• Multiprogramming, CPU Scheduling\n• Deadlock\nMemory management:\n• Dynamic storage allocation\n• Sharing main memory\n• Virtual memory\nI/O management:\n• File storage management\n• Naming\n• Concurrency, Robustness, Performance\nVirtual machines",
+    "description": "Introduction to the principles, design, and implementation of operating systems Topics: Process management: Threads and processes, synchronization; Multiprogramming, CPU Scheduling; Deadlock Memory management: Dynamic storage allocation; Sharing main memory; Virtual memory I/O management: File storage management; Naming; Concurrency, Robustness, Performance Virtual machines",
+    "language": "en"
+  },
+  {
+    "name": "Optimization",
+    "cp": 9,
+    "area": "Math",
+    "chair": "Prof. Dr. Kurt Mehlhorn",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "The students learn to model and solve optimization problems from theory as from the real world\nInhalt\nLinear Programming: Theory of polyhedra, simplex algorithm, duality, ellipsoid method * Integer linear programming: Branchand-Bound, cutting planes, TDI-Systems * Network flow: Minimum cost network flow, minimum mean cycle cancellation algorithm, network simplex method * Matchings in graphs: Polynomial matching algorithms in general graphs, integrality of\nthe matching polytope, cutting planes * Approximation algorithms: LP-Rounding, greedy methods, knapsack, bin packing,\nsteiner trees and forests, survivable network design",
+    "description": "The students learn to model and solve optimization problems from theory as from the real world Topics: Linear Programming: Theory of polyhedra, simplex algorithm, duality, ellipsoid method * Integer linear programming: Branchand-Bound, cutting planes, TDI-Systems * Network flow: Minimum cost network flow, minimum mean cycle cancellation algorithm, network simplex method * Matchings in graphs: Polynomial matching algorithms in general graphs, integrality of the matching polytope, cutting planes * Approximation algorithms: LP-Rounding, greedy methods, knapsack, bin packing, steiner trees and forests, survivable network design",
+    "language": "en"
+  },
+  {
+    "name": "Security",
+    "cp": 9,
+    "area": "Security",
+    "chair": "Prof. Dr. Michael Backes",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Description, assessment, development and application of security mechanisms, techniques and tools.\nInhalt\n• Basic Cryptography,\n• Specification and verification of security protocols,\n• Security policies: access control, information flow analysis,\n• Network security,\n• Media security,\n• Security engineering",
+    "description": "Description, assessment, development and application of security mechanisms, techniques and tools. Topics: Basic Cryptography,; Specification and verification of security protocols,; Security policies: access control, information flow analysis,; Network security,; Media security,; Security engineering",
+    "language": "en"
+  },
+  {
+    "name": "Semantics",
+    "cp": 9,
+    "area": "Theory",
+    "chair": "Prof. Dr. Gert Smolka",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Introduction to Computational Logic",
+        "type": "required"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Understanding of\n• Logical structure of programming languages\n• Formal models of programming languages\n• Type and module systems for programming languages\nInhalt\nTheory of programming languages, in particular:\n• Formal models of functional and object-oriented languages\n• Lambda Calculi (untyped, simply typed, System F, F-omega, Lambda Cube, subtyping, recursive types, Curry-Howard\nCorrespondence)\n• Algorithms for type checking and type reconstruction",
+    "description": "Understanding of; Logical structure of programming languages; Formal models of programming languages; Type and module systems for programming languages Topics: Theory of programming languages, in particular: Formal models of functional and object-oriented languages; Lambda Calculi (untyped, simply typed, System F, F-omega, Lambda Cube, subtyping, recursive types, Curry-Howard Correspondence); Algorithms for type checking and type reconstruction",
+    "language": "en"
+  },
+  {
+    "name": "Software Engineering",
+    "cp": 9,
+    "area": "Software Engineering",
+    "chair": "Prof. Dr. Sven Apel",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Software Engineering Lab (Softwarepraktikum)",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "• The students know and apply modern software development techniques.\n• They are aware of key factors contributing to the complexity of real-world software systems, in particular, software\nvariability, configurability, feature interaction, crosscutting concerns, and how to address them.\n• They know how to apply established design and implementation techniques to master software complexity.\n• They are aware of advanced design and implementation techniques, including collaboration-based design, parametric\npolymorphism, traits and mixins.\n• They are aware of advanced quality assurance techniques that take the complexity of real-world software systems into\naccount: variability-aware analysis, sampling, feature-interaction detection, predictive performance modeling, etc.\n• They appreciate the role of non-functional properties and know how to predict and optimize software systems regarding these properties.\n• They are able to use formal methods to reason about key techniques and properties covered in the lecture\nInhalt\n• Domain analysis, feature modeling\n• Automated reasoning about software configuration using SAT solvers\n• Runtime parameters, design patterns, frameworks\n• Version control, build systems, preprocessors\n• Collaboration-based design\n• Parametric polymorphism, traits, mixins\n• Expression problem, preplanning problem, code scattering & tangling, tyranny of the dominant decomposition, inheritance vs. delegation vs. mixin composition\n• Feature interaction problem (structural, control- & data-flow, behavioral, non-functional feature interactions)\n• Variability-aware analysis and variational program representation (with applications to type checking and static program analysis)\n• Sampling (random, coverage)\n• Machine learning for software performance prediction and optimization",
+    "description": "The students know and apply modern software development techniques.; They are aware of key factors contributing to the complexity of real-world software systems, in particular, software variability, configurability, feature interaction, crosscutting concerns, and how to address them.; They know how to apply established design and implementation techniques to master software complexity.; They are aware of advanced design and implementation techniques, including collaboration-based design, parametric polymorphism, traits and mixins.; They are aware of advanced quality assurance techniques that take the complexity of real-world software systems into account: variability-aware analysis, sampling, feature-interaction detection, predictive performance modeling, etc.; They appreciate the role of non-functional properties and know how to predict and optimize software systems regarding these properties.; They are able to use formal methods to reason about key techniques and properties covered in the lecture Topics: Domain analysis, feature modeling; Automated reasoning about software configuration using SAT solvers; Runtime parameters, design patterns, frameworks; Version control, build systems, preprocessors; Collaboration-based design; Parametric polymorphism, traits, mixins; Expression problem, preplanning problem, code scattering & tangling, tyranny of the dominant decomposition, inheritance vs. delegation vs. mixin composition; Feature interaction problem (structural, control- & data-flow, behavioral, non-functional feature interactions); Variability-aware analysis and variational program representation (with applications to type checking and static program analysis); Sampling (random, coverage); Machine learning for software performance prediction and optimization",
+    "language": "en"
+  },
+  {
+    "name": "Verification",
+    "cp": 9,
+    "area": "Theory",
+    "chair": "Prof. Dr.-Ing. Holger Hermanns",
+    "term": null,
+    "recommended_semester": 5,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "The students become familiar with the standard methods in computer-aided verification. They understand the theoretical\nfoundations and are able to assess the advantages and disadvantages of different methods for a specific verification project.\nThe students gain first experience with manual correctness proofs and with the use of verification tools.\nInhalt\n• models of computation and specification languages: temporal logics, automata over infinite objects, process algebra\n• deductive verification: proof systems (e.g., Floyd, Hoare, Manna/Pnueli), relative completeness, compositionality\n• model checking: complexity of model checking algorithms, symbolic model checking, abstraction case studies",
+    "description": "The students become familiar with the standard methods in computer-aided verification. They understand the theoretical foundations and are able to assess the advantages and disadvantages of different methods for a specific verification project. The students gain first experience with manual correctness proofs and with the use of verification tools. Topics: models of computation and specification languages: temporal logics, automata over infinite objects, process algebra; deductive verification: proof systems (e.g., Floyd, Hoare, Manna/Pnueli), relative completeness, compositionality; model checking: complexity of model checking algorithms, symbolic model checking, abstraction case studies",
+    "language": "en"
+  },
+  {
+    "name": "Audio-Visual Communication and Networks",
+    "cp": 9,
+    "area": "Systems",
+    "chair": "Prof. Dr.-Ing. Thorsten Herfet",
+    "term": null,
+    "recommended_semester": 6,
+    "prerequisites": [
+      {
+        "name": "Digital Transmission & Signal Processing",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "AVCN will deepen the students’ knowledge on modern communications systems and will focus on wireless systems.\nSince from a telecommunications perspective the combination of audio/visual data – meaning inherently high data rate and\nputting high requirements on the realtime capabilities of the underlying network – and wireless transmission – that is unreliable and highly dynamic with respect to the channel characteristics and its capacity – is the most demanding application\ndomain.\nInhalt\nAs the basic principle the course will study and introduce the building blocks of wireless communication systems. Multiple\naccess schemes like TDMA, FDMA, CDMA and SDMA are introduced, antennas and propagation incl. link budget calculations\nare dealt with and more advanced channel models like MIMO are investigated. Modulation and error correction technologies\npresented in Telecommunications I will be expanded by e.g. turbo coding and receiver architectures like RAKE and BLAST\nwill be introduced. A noticeable portion of the lecture will present existing and future wireless networks and their extensions\nfor audio/visual data. Examples include 802.11n and the terrestrial DVB system (DVB-T2).",
+    "description": "AVCN will deepen the students’ knowledge on modern communications systems and will focus on wireless systems. Since from a telecommunications perspective the combination of audio/visual data – meaning inherently high data rate and putting high requirements on the realtime capabilities of the underlying network – and wireless transmission – that is unreliable and highly dynamic with respect to the channel characteristics and its capacity – is the most demanding application domain. Topics: As the basic principle the course will study and introduce the building blocks of wireless communication systems. Multiple access schemes like TDMA, FDMA, CDMA and SDMA are introduced, antennas and propagation incl. link budget calculations are dealt with and more advanced channel models like MIMO are investigated. Modulation and error correction technologies presented in Telecommunications I will be expanded by e.g. turbo coding and receiver architectures like RAKE and BLAST will be introduced. A noticeable portion of the lecture will present existing and future wireless networks and their extensions for audio/visual data. Examples include 802.11n and the terrestrial DVB system (DVB-T2).",
+    "language": "en"
+  },
+  {
+    "name": "Automata, Games and Verification",
+    "cp": 6,
+    "area": "Theory",
+    "chair": "Prof. Bernd Finkbeiner, Ph.D.",
+    "term": null,
+    "recommended_semester": 6,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "The students will gain a deep understanding of the automata-theoretic background of automated verification and program\nsynthesis.\nInhalt\nThe theory of automata over infinite objects provides a succinct, expressive and formal framework for reasoning about reactive systems, such as communication protocols and control systems. Reactive systems are characterized by their nonterminating behaviour and persistent interaction with their environment.\nIn this course we study the main ingredients of this elegant theory, and its application to automatic verification (model checking) and program synthesis.\n• Automata over infinite words and trees (omega-automata)\n• Infinite two-person games\n• Logical systems for the specification of nonterminating behavior\n• Transformation of automata according to logical operations",
+    "description": "The students will gain a deep understanding of the automata-theoretic background of automated verification and program synthesis. Topics: The theory of automata over infinite objects provides a succinct, expressive and formal framework for reasoning about reactive systems, such as communication protocols and control systems. Reactive systems are characterized by their nonterminating behaviour and persistent interaction with their environment. In this course we study the main ingredients of this elegant theory, and its application to automatic verification (model checking) and program synthesis.; Automata over infinite words and trees (omega-automata); Infinite two-person games; Logical systems for the specification of nonterminating behavior; Transformation of automata according to logical operations",
+    "language": "en"
+  },
+  {
+    "name": "Automated Debugging",
+    "cp": 6,
+    "area": "Software Engineering",
+    "chair": "Prof. Dr. Andreas Zeller",
+    "term": null,
+    "recommended_semester": 6,
+    "prerequisites": [
+      {
+        "name": "Programming 1",
+        "type": "required"
+      },
+      {
+        "name": "Programming 2",
+        "type": "required"
+      },
+      {
+        "name": "Software Engineering Lab (Softwarepraktikum)",
+        "type": "required"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [
+      "Python",
+      "Jupyter"
+    ],
+    "description_original": "Finding and fixing software bugs can involve lots of effort. This course addresses this problem by automating software debugging, specifically identifying failure causes, locating bugs, and fixing them. Students learn the basics of systematic debugging,\nand explore tools and techniques for automated debugging.\nInhalt\n• Tracking Problems\n• The Scientific Method\n• Cause-Effect Chains\n• Building a Debugger\n• Tracking Inputs\n• Assertions and Sanitizers\n• Detecting Anomalies\n• Statistical Fault Localization\n• Generating Tests\n• Reducing Failure-Inducing Inputs\n• Mining Software Archives\n• Fixing the Defect\n• Repairing Bugs Automatically\n• Managing Bugs",
+    "description": "Finding and fixing software bugs can involve lots of effort. This course addresses this problem by automating software debugging, specifically identifying failure causes, locating bugs, and fixing them. Students learn the basics of systematic debugging, and explore tools and techniques for automated debugging. Topics: Tracking Problems; The Scientific Method; Cause-Effect Chains; Building a Debugger; Tracking Inputs; Assertions and Sanitizers; Detecting Anomalies; Statistical Fault Localization; Generating Tests; Reducing Failure-Inducing Inputs; Mining Software Archives; Fixing the Defect; Repairing Bugs Automatically; Managing Bugs. Teaching material and practical assignments use Python code and Jupyter Notebooks.",
+    "language": "en"
+  },
+  {
+    "name": "Correspondence Problems in Computer Vision",
+    "cp": 6,
+    "area": "AI/ML",
+    "chair": "Prof. Dr. Joachim Weickert",
+    "term": null,
+    "recommended_semester": 6,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "required"
+      },
+      {
+        "name": "Mathematik für Informatiker 2",
+        "type": "required"
+      },
+      {
+        "name": "Mathematik für Informatiker 3",
+        "type": "required"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [
+      "C"
+    ],
+    "description_original": "Correspondence problems are a central topic in computer vision. Thereby, one is interested in identifying and matching\ncorresponding features in different images/views of the same scene. Typical corresondence problems are the estimation of\nmotion information from consecutive frames of an image sequence (optic flow), the reconstruction of a 3-D scene from a\nstereo image pair and the registration of medical image data from different modalities (e.g. CT and MRT). Central part of this\nlecture is the discussion of the most important correspondence problems as well as the modelling of suitable algorithms for\nsolving them.\nInhalt\n1.\nIntroduction and Overview\n2.\nGeneral Matching Concepts\n2.1 Block Matching\n2.2 Correlation Techniques\n2.3 Interest Points\n2.4 Feature-Based Methods\n3.\nOptic Flow I\n3.1 Local Differential Methods\n3.2 Parameterisation Models\n4.\nOptic Flow II\n4.1 Global Differential Methods\n4.2 Horn and Schunck\n5.\nOptic Flow III\n5.1 Advanced Constancy Assumptions\n5.2 Large Motion\n6.\nOptic Flow IV\n6.1 Robust Data Terms\n6.2 Discontinuity-Preserving Smoothness Terms\n7.\nOptic Flow V\n7.1 High Accuracy Methods\n7.2 SOR and Lienar Multigrid\n8.\nStereo Matching I\n8.1 Projective Geometry\n8.2 Epipolar Geometry\n9.\nStereo Matching II\n9.1 Estimation of the Fundamental Matrix\n10. Stereo Matching III\n10.1 Correlation Methods\n10.2 Variational Approaches\n10.3 Graph Cuts\n11. Medical Image Registration\n11.1 Mutual Information\n11.2 Elastic and Curvature Based Registration\n11.3 Landmarks\n12. Particle Image Velocimetry\n12.1 Div-Curl-Regularisation\n12.2 Incompressible Navier Stokes Prior",
+    "description": "Correspondence problems are a central topic in computer vision. Thereby, one is interested in identifying and matching corresponding features in different images/views of the same scene. Typical corresondence problems are the estimation of motion information from consecutive frames of an image sequence (optic flow), the reconstruction of a 3-D scene from a stereo image pair and the registration of medical image data from different modalities (e.g. CT and MRT). Central part of this lecture is the discussion of the most important correspondence problems as well as the modelling of suitable algorithms for solving them. Topics: 1. Introduction and Overview 2. General Matching Concepts 2.1 Block Matching 2.2 Correlation Techniques 2.3 Interest Points 2.4 Feature-Based Methods 3. Optic Flow I 3.1 Local Differential Methods 3.2 Parameterisation Models 4. Optic Flow II 4.1 Global Differential Methods 4.2 Horn and Schunck 5. Optic Flow III 5.1 Advanced Constancy Assumptions 5.2 Large Motion 6. Optic Flow IV 6.1 Robust Data Terms 6.2 Discontinuity-Preserving Smoothness Terms 7. Optic Flow V 7.1 High Accuracy Methods 7.2 SOR and Lienar Multigrid 8. Stereo Matching I 8.1 Projective Geometry 8.2 Epipolar Geometry 9. Stereo Matching II 9.1 Estimation of the Fundamental Matrix 10. Stereo Matching III 10.1 Correlation Methods 10.2 Variational Approaches 10.3 Graph Cuts 11. Medical Image Registration 11.1 Mutual Information 11.2 Elastic and Curvature Based Registration 11.3 Landmarks 12. Particle Image Velocimetry 12.1 Div-Curl-Regularisation 12.2 Incompressible Navier Stokes Prior. Programming assignments require elementary knowledge of C.",
+    "language": "en"
+  },
+  {
+    "name": "Differential Equations in Image Processing and Computer Vision",
+    "cp": 9,
+    "area": "AI/ML",
+    "chair": "Prof. Dr. Joachim Weickert",
+    "term": null,
+    "recommended_semester": 6,
+    "prerequisites": [
+      {
+        "name": "Mathematik für Informatiker 1",
+        "type": "required"
+      },
+      {
+        "name": "Mathematik für Informatiker 2",
+        "type": "required"
+      },
+      {
+        "name": "Mathematik für Informatiker 3",
+        "type": "required"
+      },
+      {
+        "name": "Image Processing and Computer Vision",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [
+      "C"
+    ],
+    "description_original": "Many modern techniques in image processing and computer vision make use of methods based on partial differential equations (PDEs) and variational calculus. Moreover, many classical methods may be reinterpreted as approximations of PDEbased techniques. In this course the students will get an in-depth insight into these methods. For each of these techniques,\nthey will learn the basic ideas as well as theoretical and algorithmic aspects. Examples from the fields of medical imaging\nand computer aided quality control will illustrate the various application possibilities.\nInhalt\n1.\nIntroduction and Overview\n2.\nLinear Diffusion Filtering\n2.1\nBasic Concepts\n2.2\nNumerics\n2.3\nLimitations and Alternatives\n3.\nNonlinear Isotropic Diffusion Filtering\n3.1\nModeling\n3.2\nContinuous Theory\n3.2\nSemidiscete Theory\n3.3\nDiscrete Theory\n3.4\nEfficient Sequential and Parallel Algorithms\n4.\nNonlinear Anisotropic Diffusion Filtering\n4.1\nModeling\n4.2\nContinuous Theory\n4.3\nDiscrete Aspects\n4.4\nEfficient Algorithms\n5.\nParameter Selection\n6.\nVariational Methods\n6.1\nBasic Ideas\n6.2\nDiscrete Aspects\n6.3\nTV Regularisation and Primal-Dual Methods\n6.4\nFunctionals of Two Variables\n7.\nVector- and Matrix-Valued Images\n8.\nUnification of Denoising Methods\n9.\nOsmosis\n9.1\nContinuous Theory and Modelling\n9.2\nDiscrete Theory and Efficient Algorithms\n10.\nImage Sequence Analysis\n10.1\nModels for the Smoothness Term\n10.2\nModels for the Data Term\n10.3\nPractical Aspects\n10.4\nNumerical Methods\n11.\nContinuous-Scale Morphology\n11.1\nBasic Ideas\n11.2\nShock Filters and Nonflat Morphology\n12.\nCurvature-Based Morphology\n12.1\nMean Curvature Motion\n12.2\nAffine Morphological Scale-Space\n13.\nPDE-Based Image Compression\n13.1\nData Selection\n13.2\nOptimised Encoding and Better PDEs",
+    "description": "Many modern techniques in image processing and computer vision make use of methods based on partial differential equations (PDEs) and variational calculus. Moreover, many classical methods may be reinterpreted as approximations of PDEbased techniques. In this course the students will get an in-depth insight into these methods. For each of these techniques, they will learn the basic ideas as well as theoretical and algorithmic aspects. Examples from the fields of medical imaging and computer aided quality control will illustrate the various application possibilities. Topics: 1. Introduction and Overview 2. Linear Diffusion Filtering 2.1 Basic Concepts 2.2 Numerics 2.3 Limitations and Alternatives 3. Nonlinear Isotropic Diffusion Filtering 3.1 Modeling 3.2 Continuous Theory 3.2 Semidiscete Theory 3.3 Discrete Theory 3.4 Efficient Sequential and Parallel Algorithms 4. Nonlinear Anisotropic Diffusion Filtering 4.1 Modeling 4.2 Continuous Theory 4.3 Discrete Aspects 4.4 Efficient Algorithms 5. Parameter Selection 6. Variational Methods 6.1 Basic Ideas 6.2 Discrete Aspects 6.3 TV Regularisation and Primal-Dual Methods 6.4 Functionals of Two Variables 7. Vector- and Matrix-Valued Images 8. Unification of Denoising Methods 9. Osmosis 9.1 Continuous Theory and Modelling 9.2 Discrete Theory and Efficient Algorithms 10. Image Sequence Analysis 10.1 Models for the Smoothness Term 10.2 Models for the Data Term 10.3 Practical Aspects 10.4 Numerical Methods 11. Continuous-Scale Morphology 11.1 Basic Ideas 11.2 Shock Filters and Nonflat Morphology 12. Curvature-Based Morphology 12.1 Mean Curvature Motion 12.2 Affine Morphological Scale-Space 13. PDE-Based Image Compression 13.1 Data Selection 13.2 Optimised Encoding and Better PDEs. Programming assignments require elementary knowledge of C.",
+    "language": "en"
+  },
+  {
+    "name": "Internet Transport",
+    "cp": 9,
+    "area": "Systems",
+    "chair": "Prof. Dr.-Ing. Thorsten Herfet",
+    "term": null,
+    "recommended_semester": 6,
+    "prerequisites": [
+      {
+        "name": "Digital Transmission & Signal Processing",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Today the majority of all services is available via Internet-connections. Other than in the past this comprises not only databut also media-services (like Voice Over IP or Video Streaming) and even Cyber-Physical Systems with their networked control\nloops.\nThe course introduces the basic characteristics of Internet-based communication (packetization on different layers, packet\nerror detection and correction). It shows how existing protocols like HTTP, TCP and UDP can be shaped and evolved to fulfill\nthe service requirements and how new protocols should be designed to serve the large variety of services.\nInhalt\n• Introcudion of EverythingoverIP and IPoverEverything\n• Theory of erasure channels (i.i.d, Gilbert-Elliott, channel capacity, minimum redundancy information)\n• Wireless link layers (WiFi, PHY-bursts, Logical Link Control with DCF & EDCA, aggregation and ACK-techniques)\n• Frame Check Sums, Cyclic Redundancy Checks\n• Time Sensitive Networking\n• Transport Layer services (flow control, congestion control, error control, segmentation and reassembly)\n• QUIC media transport\n• Error Coding under predictable reliability and latency (MDS-codes, binary codes)\n• Upper layer protocols (HTTP, RTP/RTSP, DASH)",
+    "description": "Today the majority of all services is available via Internet-connections. Other than in the past this comprises not only databut also media-services (like Voice Over IP or Video Streaming) and even Cyber-Physical Systems with their networked control loops. The course introduces the basic characteristics of Internet-based communication (packetization on different layers, packet error detection and correction). It shows how existing protocols like HTTP, TCP and UDP can be shaped and evolved to fulfill the service requirements and how new protocols should be designed to serve the large variety of services. Topics: Introcudion of EverythingoverIP and IPoverEverything; Theory of erasure channels (i.i.d, Gilbert-Elliott, channel capacity, minimum redundancy information); Wireless link layers (WiFi, PHY-bursts, Logical Link Control with DCF & EDCA, aggregation and ACK-techniques); Frame Check Sums, Cyclic Redundancy Checks; Time Sensitive Networking; Transport Layer services (flow control, congestion control, error control, segmentation and reassembly); QUIC media transport; Error Coding under predictable reliability and latency (MDS-codes, binary codes); Upper layer protocols (HTTP, RTP/RTSP, DASH)",
+    "language": "en"
+  },
+  {
+    "name": "Introduction to Image Acquisition Methods",
+    "cp": 4,
+    "area": "AI/ML",
+    "chair": "Prof. Dr. Joachim Weickert",
+    "term": null,
+    "recommended_semester": 6,
+    "prerequisites": [
+      {
+        "name": "Image Processing and Computer Vision",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "The course is designed as a supplement for image processing lectures, to be attended before, after or parallel to them.\nParticipants shall understand\n• what are digital images\n• how they are acquired\n• what they encode and what they mean\n• which limitations are introduced by the image acquisition.\nThis knowledge will be helpful in selecting adequate methods for processing image data arising from different methods.\nInhalt\nA broad variety of image acquisition methods is described, including imaging by virtually all sorts of electromagnetic waves,\nacoustic imaging, magnetic resonance imaging and more. While medical imaging methods play an important role, the overview\nis not limited to them.\nStarting from physical foundations, description of each image acquisition method extends via aspects of technical realisation\nto mathematical modelling and representation of the data.",
+    "description": "The course is designed as a supplement for image processing lectures, to be attended before, after or parallel to them. Participants shall understand; what are digital images; how they are acquired; what they encode and what they mean; which limitations are introduced by the image acquisition. This knowledge will be helpful in selecting adequate methods for processing image data arising from different methods. Topics: A broad variety of image acquisition methods is described, including imaging by virtually all sorts of electromagnetic waves, acoustic imaging, magnetic resonance imaging and more. While medical imaging methods play an important role, the overview is not limited to them. Starting from physical foundations, description of each image acquisition method extends via aspects of technical realisation to mathematical modelling and representation of the data.",
+    "language": "en"
+  },
+  {
+    "name": "Realistic Image Synthesis",
+    "cp": 9,
+    "area": "Other",
+    "chair": "Prof. Dr. Philipp Slusallek",
+    "term": null,
+    "recommended_semester": 6,
+    "prerequisites": [
+      {
+        "name": "Computer Graphics",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "At the core of computer graphics is the requirement to render highly realistic and often even physically-accurate images of\nvirtual 3D scenes. In this lecture students will learn about physically-based lighting simulation techniques to compute the\ndistribution of light even in complex environment. The course also covers issues of perception of images, including also HDR\ntechnology, display technology, and related topics.\nAfter this course students should be able to build their own highly realistic but also efficient rendering system.\nInhalt\n• Rendering Equation\n• Radiosity and Finite-Element Techniques\n• Probability Theory\n• Monte-Carlo Integration & Importance Sampling\n• Variance Reduction & Advanced Sampling Techniques\n• BRDFs and Inversion Methods\n• Path Tracing & * Bidirectional Path Tracing\n• Virtual Point-Light Techniques\n• Density Estimation & Photon Mapping\n• Vertex Connection & Merging\n• Path Guiding\n• Spatio-Temporal Sampling & Reconstruction\n• Approaches for Interactive Global Illumination\n• Machine Learning Techniques in Rendering\n• Human Perception\n• HDR & Tone-Mapping\n• Modern Display Technology\n• Perception-Based Rendering",
+    "description": "At the core of computer graphics is the requirement to render highly realistic and often even physically-accurate images of virtual 3D scenes. In this lecture students will learn about physically-based lighting simulation techniques to compute the distribution of light even in complex environment. The course also covers issues of perception of images, including also HDR technology, display technology, and related topics. After this course students should be able to build their own highly realistic but also efficient rendering system. Topics: Rendering Equation; Radiosity and Finite-Element Techniques; Probability Theory; Monte-Carlo Integration & Importance Sampling; Variance Reduction & Advanced Sampling Techniques; BRDFs and Inversion Methods; Path Tracing & * Bidirectional Path Tracing; Virtual Point-Light Techniques; Density Estimation & Photon Mapping; Vertex Connection & Merging; Path Guiding; Spatio-Temporal Sampling & Reconstruction; Approaches for Interactive Global Illumination; Machine Learning Techniques in Rendering; Human Perception; HDR & Tone-Mapping; Modern Display Technology; Perception-Based Rendering",
+    "language": "en"
+  },
+  {
+    "name": "Trusted AI Planning",
+    "cp": 6,
+    "area": "AI/ML",
+    "chair": "Prof. Dr. Jörg Hoffmann",
+    "term": null,
+    "recommended_semester": 6,
+    "prerequisites": [
+      {
+        "name": "Programming 1",
+        "type": "recommended"
+      },
+      {
+        "name": "Programming 2",
+        "type": "recommended"
+      },
+      {
+        "name": "Elements of Machine Learning",
+        "type": "recommended"
+      },
+      {
+        "name": "Grundzüge von Algorithmen und Datenstrukturen",
+        "type": "recommended"
+      },
+      {
+        "name": "Artificial Intelligence",
+        "type": "recommended"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Knowledge about methods for learning, verifying and testing action policies in AI Planning; understanding of algorithmic\ntechniques enabling these methods.\nInhalt\n• Introduction to basic AI concepts needed in the course\n• Partial-order reduction\n• Dominance pruning\n• SAT-based planning\n• ASNet action policies\n• Safety verification of neural action policies, basic methods\n• Safety verification of neural action policies: policy predicate abstraction\n• Testing methods for learned action policies, deterministic and probabilistic settings",
+    "description": "Knowledge about methods for learning, verifying and testing action policies in AI Planning; understanding of algorithmic techniques enabling these methods. Topics: Introduction to basic AI concepts needed in the course; Partial-order reduction; Dominance pruning; SAT-based planning; ASNet action policies; Safety verification of neural action policies, basic methods; Safety verification of neural action policies: policy predicate abstraction; Testing methods for learned action policies, deterministic and probabilistic settings",
+    "language": "en"
+  },
+  {
+    "name": "Bachelor-Seminar",
+    "cp": 9,
+    "area": "Other",
+    "chair": "Studiendekan der Fakultät Mathematik und Informatik",
+    "term": "both",
+    "recommended_semester": 6,
+    "prerequisites": [],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Im Bachelorseminar erwirbt der Studierende unter Anleitung die Fähigkeit zum wissenschaftlichen Arbeiten im Kontext eines\nangemessen Themengebietes.\nAm Ende des Bachelorseminars sind die Grundlagen für eine erfolgreiche Anfertigung der Bachelorarbeit gelegt, und wesentliche\nLösungsansätze bereits eruiert.\nDas Bachelorseminar bereitet somit die Themenstellung und Ausführung der Bachelorarbeit vor.\nEs vermittelt darüber hinaus praktische Fähigkeiten des wissenschaftlichen Diskurses. Diese Fähigkeiten werden durch die\naktive Teilnahme an einem Lesekreis vermittelt, in welchem die Auseinandersetzung mit wissenschaftlich anspruchsvollen\nThemen geübt wird.\nInhalt\nEinarbeitung in ein wissenschaftliches Themengebiet innerhalb der Informatik.\nAnfertigung einer schriftlichen Ausarbeitung der Aufgabenstellung der Bachelorarbeit und der relevanten wissenschaftlichen\nLiteratur.\nFachvortrag über das Themengebiet und die geplante Aufgabenstellung der Bachelorarbeit.\nDas Thema wird in enger Absprache mit dem anleitenden Dozenten definiert.",
+    "description": "Guided preparation for scientific work on a Bachelor's thesis topic. Students survey relevant research literature, participate in an active reading group, write a structured problem statement and literature report, and present their planned thesis topic and solution approaches.",
+    "language": "de"
+  },
+  {
+    "name": "Bachelor-Arbeit",
+    "cp": 12,
+    "area": "Other",
+    "chair": "Studiendekan der Fakultät Mathematik und Informatik",
+    "term": "both",
+    "recommended_semester": 6,
+    "prerequisites": [
+      {
+        "name": "Bachelor-Seminar",
+        "type": "required"
+      }
+    ],
+    "languages_taught": [],
+    "languages_used": [],
+    "description_original": "Die Bachelor-Arbeit ist eine Projektarbeit, die unter Anleitung ausgeführt wird. Sie soll der Kandidaten/die Kandidatin in der\nLage versetzen, innerhalb einer vorgegebenen Frist ein Problem aus dem Gebiet der Informatik selbständig zu lösen und die\nErgebnisse in wissenschaftlich angemessener Form zu dokumentieren.\nInhalt\nBearbeitung einer aktuellen Problemstellung aus der Informatik unter Anleitung. Adäquate Dokumentation der Ergebnisse\nin Form einer wissenschaftlichen Abschlussarbeit.\nDas Thema wird in enger Absprache mit dem anleitenden Dozenten definiert.",
+    "description": "Independent supervised research or engineering project in computer science completed within three months. Students solve a current problem in informatics, document methodology and results in a formal scientific thesis, and present and defend their work in a final colloquium.",
+    "language": "de"
+  }
+]

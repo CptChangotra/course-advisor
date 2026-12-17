@@ -1,0 +1,137 @@
+- id: q01_vague_ai
+  category: vague
+  semester: 3
+  language: en
+  question: "I like AI and want to explore how intelligent agents and machine learning work."
+  expected_courses:
+    - "Elements of Machine Learning"
+    - "Artificial Intelligence"
+    - "Machine Learning"
+
+- id: q02_vague_security
+  category: vague
+  semester: 5
+  language: en
+  question: "I want to get into cybersecurity, cryptography, and privacy."
+  expected_courses:
+    - "Security"
+    - "Cryptography"
+
+- id: q03_vague_graphics
+  category: vague
+  semester: 5
+  language: en
+  question: "I enjoy 3D graphics, rendering, and visual computing."
+  expected_courses:
+    - "Computer Graphics"
+    - "Realistic Image Synthesis"
+    - "Image Processing and Computer Vision"
+
+- id: q04_specific_compilers
+  category: specific
+  semester: 5
+  language: en
+  question: "How are programming languages parsed, type-checked, and compiled to machine code?"
+  expected_courses:
+    - "Compiler Construction"
+
+- id: q05_specific_databases
+  category: specific
+  semester: 5
+  language: en
+  question: "I want to learn database management system internals, indexing, and transactions."
+  expected_courses:
+    - "Database Systems"
+    - "Big Data Engineering"
+
+- id: q06_specific_os
+  category: specific
+  semester: 5
+  language: en
+  question: "I want to understand operating system kernels, scheduling, virtualization, and file systems."
+  expected_courses:
+    - "Operating Systems"
+    - "Systemarchitektur"
+
+- id: q07_specific_logic
+  category: specific
+  semester: 5
+  language: en
+  question: "I am interested in SAT solvers, automated theorem proving, and formal logic."
+  expected_courses:
+    - "Automated Reasoning"
+    - "Introduction to Computational Logic"
+
+- id: q08_sem_1_prog
+  category: semester_limited
+  semester: 1
+  language: en
+  question: "I am a first-semester beginner looking for my first functional programming course."
+  expected_courses:
+    - "Programming 1"
+
+- id: q09_sem_2_arch
+  category: semester_limited
+  semester: 2
+  language: en
+  question: "What systems and computer architecture course should I take in my second semester?"
+  expected_courses:
+    - "Systemarchitektur"
+
+- id: q10_sem_4_bde
+  category: semester_limited
+  semester: 4
+  language: en
+  question: "I want a hands-on big data engineering and SQL course offered in summer."
+  expected_courses:
+    - "Big Data Engineering"
+
+- id: q11_prereq_debugging
+  category: prereq_trap
+  semester: 2
+  language: en
+  question: "I want to take Automated Debugging to find software bugs automatically."
+  expected_courses:
+    - "Software Engineering Lab (Softwarepraktikum)"
+    - "Programming 2"
+
+- id: q12_prereq_rendering
+  category: prereq_trap
+  semester: 2
+  language: en
+  question: "I want to take Realistic Image Synthesis for physically accurate ray tracing."
+  expected_courses:
+    - "Computer Graphics"
+
+- id: q13_prereq_distributed
+  category: prereq_trap
+  semester: 2
+  language: en
+  question: "I want to take Distributed Systems next."
+  expected_courses:
+    - "Nebenläufige Programmierung"
+    - "Operating Systems"
+
+- id: q14_german_theory
+  category: german
+  semester: 3
+  language: de
+  question: "Welche Vorlesung behandelt Turingmaschinen, Berechenbarkeit, P vs NP und Komplexitätstheorie?"
+  expected_courses:
+    - "Grundzüge der Theoretischen Informatik"
+
+- id: q15_out_of_catalogue
+  category: out_of_catalogue
+  semester: 2
+  language: en
+  out_of_catalogue: true
+  question: "I want to study organic chemistry synthesis and clinical pharmacology."
+  expected_courses: []
+
+- id: q16_language_java
+  category: specific
+  language: en
+  question: "Where can I learn Java?"
+  expected_courses:
+    - "Programming 2"
+    - "Nebenläufige Programmierung"
