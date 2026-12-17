@@ -73,6 +73,29 @@ On first start, the `api` container waits for Neo4j to become healthy, creates u
 
 ---
 
+## Architecture & Engineering
+
+```mermaid
+flowchart LR
+    PDF["modulhandbuch.pdf<br/>(53 B.Sc. Informatik Modules)"] -->|"scripts/extract.py<br/>PyMuPDF rawdict + PUA/ft fix"| JSON["data/courses.json<br/>(English + Normalized Prereqs)"]
+    JSON -->|"scripts/load.py<br/>Batch <=50 + data/embeddings.json"| NEO["Neo4j 5<br/>Vector Index + Knowledge Graph"]
+    UI["frontend/index.html<br/>Plain HTML/JS + vis-network"] -->|"POST /ask"| API["FastAPI Backend<br/>app/main.py"]
+    API -->|"1. Embed query"| OAI["OpenAI Embeddings API"]
+    API -->|"2. Vector top-15 +<br/>language match + 1..3-hop Cypher"| NEO
+    API -->|"3. Grounded prompt<br/>(LangChain ChatOpenAI)"| LLM["OpenAI Chat API<br/>(or Ollama via OPENAI_BASE_URL)"]
+```
+
+### Neo4j Graph Model
+
+```mermaid
+flowchart LR
+    C1["(:Course)<br/>name, cp, semester,<br/>description, embedding"] -->|"[:REQUIRES {type: required|recommended}]"| C2["(:Course)"]
+    C1 -->|"[:BELONGS_TO]"| A["(:Area)<br/>AI/ML, Systems, Theory,<br/>Security, Software Eng, Math, Other"]
+    C1 -->|"[:OFFERED_BY]"| H["(:Chair)"]
+    C1 -->|"[:OFFERED_IN]"| T["(:Term)<br/>winter | summer | both"]
+```
+
+
 ## Features
 
 ### Interactive Web UI & Knowledge Subgraph
@@ -110,28 +133,6 @@ On first start, the `api` container waits for Neo4j to become healthy, creates u
 This project is open source — feel free to fork the repository, open an issue, or submit a pull request against `main`.
 
 ---
-
-## Architecture & Engineering
-
-```mermaid
-flowchart LR
-    PDF["modulhandbuch.pdf<br/>(53 B.Sc. Informatik Modules)"] -->|"scripts/extract.py<br/>PyMuPDF rawdict + PUA/ft fix"| JSON["data/courses.json<br/>(English + Normalized Prereqs)"]
-    JSON -->|"scripts/load.py<br/>Batch <=50 + data/embeddings.json"| NEO["Neo4j 5<br/>Vector Index + Knowledge Graph"]
-    UI["frontend/index.html<br/>Plain HTML/JS + vis-network"] -->|"POST /ask"| API["FastAPI Backend<br/>app/main.py"]
-    API -->|"1. Embed query"| OAI["OpenAI Embeddings API"]
-    API -->|"2. Vector top-15 +<br/>language match + 1..3-hop Cypher"| NEO
-    API -->|"3. Grounded prompt<br/>(LangChain ChatOpenAI)"| LLM["OpenAI Chat API<br/>(or Ollama via OPENAI_BASE_URL)"]
-```
-
-### Neo4j Graph Model
-
-```mermaid
-flowchart LR
-    C1["(:Course)<br/>name, cp, semester,<br/>description, embedding"] -->|"[:REQUIRES {type: required|recommended}]"| C2["(:Course)"]
-    C1 -->|"[:BELONGS_TO]"| A["(:Area)<br/>AI/ML, Systems, Theory,<br/>Security, Software Eng, Math, Other"]
-    C1 -->|"[:OFFERED_BY]"| H["(:Chair)"]
-    C1 -->|"[:OFFERED_IN]"| T["(:Term)<br/>winter | summer | both"]
-```
 
 ### Key Technical Decisions
 
