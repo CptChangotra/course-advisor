@@ -96,6 +96,26 @@ flowchart LR
     C1 -->|"[:OFFERED_IN]"| T["(:Term)<br/>winter | summer | both"]
 ```
 
+```cypher
+(:Course {name, cp, semester, description, embedding})
+(:Area {name})
+(:Chair {name})
+(:Term {name})            // winter | summer | both
+
+(:Course)-[:REQUIRES {type}]->(:Course)   // type: required | recommended
+(:Course)-[:BELONGS_TO]->(:Area)          // AI/ML, Systems, Theory, ...
+(:Course)-[:OFFERED_BY]->(:Chair)
+(:Course)-[:OFFERED_IN]->(:Term)
+
+CREATE CONSTRAINT course_name IF NOT EXISTS FOR (c:Course) REQUIRE c.name IS UNIQUE;
+CREATE CONSTRAINT area_name IF NOT EXISTS FOR (a:Area) REQUIRE a.name IS UNIQUE;
+CREATE CONSTRAINT chair_name IF NOT EXISTS FOR (h:Chair) REQUIRE h.name IS UNIQUE;
+CREATE CONSTRAINT term_name IF NOT EXISTS FOR (t:Term) REQUIRE t.name IS UNIQUE;
+CREATE VECTOR INDEX course_embedding IF NOT EXISTS FOR (c:Course) ON (c.embedding)
+OPTIONS {indexConfig: {`vector.dimensions`: 1536, `vector.similarity_function`: 'cosine'}};
+```
+
+
 ### Key Technical Decisions
 
 - **Two-pass `MERGE` graph loader (`scripts/load.py`)**: Creates `:Course`, `:Area`, `:Chair`, and `:Term` nodes first, then links `[:REQUIRES]`, `[:BELONGS_TO]`, `[:OFFERED_BY]`, and `[:OFFERED_IN]` edges idempotently.
