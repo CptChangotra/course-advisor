@@ -9,7 +9,7 @@ from langchain_openai import ChatOpenAI
 
 from app.config import Settings
 from app.models import CourseCard
-from app.retrieval import UpstreamServiceError, _sanitize_detail
+from app.retrieval import UpstreamServiceError, _sanitize_detail, extract_query_areas
 
 SYSTEM_PROMPT = """You are the Saarland University (UdS) B.Sc. Informatik Course Advisor.
 Your sole source of truth is the COURSE CONTEXT below retrieved from the official Modulhandbuch.
@@ -22,7 +22,7 @@ Strict grounding rules:
    - Term offered (note "irregular / at least every two years" when term is null)
    - Why it fits the student's question (including exact programming languages/topics if asked)
    - Prerequisites the student must or should finish first (clearly distinguish required vs. recommended; do NOT present prerequisite courses as teaching the requested language unless they actually do)
-4. If none of the courses in COURSE CONTEXT genuinely match the student's topic (or if relevance scores are too low to fit), explicitly state that no matching course was found in the UdS B.Sc. Informatik catalogue. Do NOT force unrelated recommendations.
+4. If the student asks for a course or topic that has nothing to do with Informatik (Computer Science) or Mathematics, OR if none of the courses in COURSE CONTEXT genuinely match the student's topic (or relevance scores are too low to fit), explicitly state that no matching course was found in the UdS B.Sc. Informatik catalogue. Do NOT force unrelated recommendations, and do NOT show, list, or mention any study path, prerequisite chain, or prerequisite courses at all. However, DO accept vague or colloquial Informatik/Math terms and map them to the closest relevant CS/Math courses in COURSE CONTEXT.
 5. Reply in the language specified below (if set to auto, match the language of the student's question).
 6. End your answer with ONLY the single closing reminder matching your reply language (do not print both):
    - If replying in English: "Note: Please check LSF and the official Modulhandbuch before enrolling."
@@ -123,8 +123,14 @@ class CourseAdvisorLLM:
         else:
             language_rule = "Match the exact language of the student's question (English or German)."
 
+        matched_areas = extract_query_areas(question)
         max_score = max((c.score for c in courses), default=0.0)
-        if max_score < 0.64:
+        if matched_areas:
+            relevance_note = (
+                f"Domain match ({', '.join(sorted(matched_areas))}, max similarity={max_score:.3f}). "
+                "Recommend the matching courses from COURSE CONTEXT."
+            )
+        elif max_score < 0.45:
             relevance_note = (
                 f"LOW RELEVANCE (max similarity={max_score:.3f}). "
                 "Verify carefully whether any course actually matches; if not, state it is not in the catalogue."

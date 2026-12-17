@@ -363,6 +363,21 @@
       cursor: pointer;
       white-space: nowrap;
     }
+    .small-btn.match-high {
+      background: rgba(16, 185, 129, 0.18);
+      border-color: rgba(16, 185, 129, 0.65);
+      color: #6ee7b7;
+    }
+    .small-btn.match-mid {
+      background: rgba(242, 169, 0, 0.18);
+      border-color: rgba(242, 169, 0, 0.65);
+      color: #fcd34d;
+    }
+    .small-btn.match-low {
+      background: rgba(239, 68, 68, 0.18);
+      border-color: rgba(239, 68, 68, 0.65);
+      color: #fca5a5;
+    }
     .small-btn:hover { border-color: var(--accent); }
 
     .graph-panel { position: sticky; top: 18px; }
@@ -378,6 +393,39 @@
       gap: 8px;
       flex-wrap: wrap;
       margin-bottom: 10px;
+    }
+    .graph-viewport {
+      position: relative;
+      width: 100%;
+    }
+    .graph-panel.maximized .graph-viewport {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+    }
+    .graph-max-icon-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 5;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      padding: 0;
+      border-radius: 8px;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(51, 65, 85, 0.7);
+      color: var(--muted);
+      cursor: pointer;
+      opacity: 0.75;
+      transition: opacity 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .graph-max-icon-btn:hover {
+      opacity: 1;
+      color: var(--text);
+      border-color: var(--accent);
     }
     #graph-container {
       width: 100%;
@@ -501,11 +549,20 @@
             <button type="button" class="small-btn" id="zoom-in-btn" title="Zoom in">+</button>
             <button type="button" class="small-btn" id="zoom-out-btn" title="Zoom out">−</button>
             <button type="button" class="small-btn" id="fit-graph-btn">Fit View</button>
-            <button type="button" class="small-btn" id="maximize-graph-btn">Maximize</button>
             <button type="button" class="small-btn" id="reset-graph-btn" style="display: none;">Back to Query Graph</button>
           </div>
         </div>
-        <div id="graph-container"></div>
+        <div class="graph-viewport">
+          <button type="button" class="graph-max-icon-btn" id="graph-max-icon-btn" title="Maximize graph" aria-label="Maximize graph">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <polyline points="9 21 3 21 3 15"></polyline>
+              <line x1="21" y1="3" x2="14" y2="10"></line>
+              <line x1="3" y1="21" x2="10" y2="14"></line>
+            </svg>
+          </button>
+          <div id="graph-container"></div>
+        </div>
         <div class="legend">
           <span class="legend-item"><span class="swatch" style="background:#6366f1;"></span>Recommended Course</span>
           <span class="legend-item"><span class="swatch" style="background:#f59e0b;"></span>Prerequisite</span>
@@ -540,7 +597,7 @@
     const zoomInBtn = document.getElementById("zoom-in-btn");
     const zoomOutBtn = document.getElementById("zoom-out-btn");
     const fitGraphBtn = document.getElementById("fit-graph-btn");
-    const maximizeGraphBtn = document.getElementById("maximize-graph-btn");
+    const graphMaxIconBtn = document.getElementById("graph-max-icon-btn");
     const resetGraphBtn = document.getElementById("reset-graph-btn");
 
     let network = null;
@@ -735,9 +792,14 @@
       network.moveTo({ scale: nextScale, animation: { duration: 150 } });
     });
 
+    const MAXIMIZE_ICON_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>`;
+    const RESTORE_ICON_SVG = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 14 10 14 10 20"></polyline><polyline points="20 10 14 10 14 4"></polyline><line x1="14" y1="10" x2="21" y2="3"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>`;
+
     function setGraphMaximized(maximized) {
       graphPanelEl.classList.toggle("maximized", maximized);
-      maximizeGraphBtn.textContent = maximized ? "Restore" : "Maximize";
+      graphMaxIconBtn.innerHTML = maximized ? RESTORE_ICON_SVG : MAXIMIZE_ICON_SVG;
+      graphMaxIconBtn.title = maximized ? "Restore graph" : "Maximize graph";
+      graphMaxIconBtn.setAttribute("aria-label", maximized ? "Restore graph" : "Maximize graph");
       if (network) {
         requestAnimationFrame(() => {
           network.redraw();
@@ -746,7 +808,7 @@
       }
     }
 
-    maximizeGraphBtn.addEventListener("click", () => {
+    graphMaxIconBtn.addEventListener("click", () => {
       setGraphMaximized(!graphPanelEl.classList.contains("maximized"));
     });
 
@@ -794,7 +856,22 @@
     function renderCourses(courses) {
       coursesListEl.innerHTML = "";
       if (!courses || courses.length === 0) return;
+
+      const sortedScores = courses.map((c) => Number(c.score)).sort((a, b) => a - b);
+      const mid = Math.floor(sortedScores.length / 2);
+      const medianScore = sortedScores.length % 2 === 0
+        ? (sortedScores[mid - 1] + sortedScores[mid]) / 2
+        : sortedScores[mid];
+
       for (const c of courses) {
+        const score = Number(c.score);
+        const matchPct = (score * 100).toFixed(1);
+        let matchClass = "match-low";
+        if (score > 0.70) {
+          matchClass = "match-high";
+        } else if (score >= medianScore) {
+          matchClass = "match-mid";
+        }
         const termText = c.term ? c.term : "irregular (≥2 yrs)";
         const card = document.createElement("article");
         card.className = "course-card";
@@ -825,12 +902,11 @@
                 ${escapeHtml(c.area || "Other")} · ${escapeHtml(c.chair || "UdS Informatik")}
               </div>
             </div>
-            <button type="button" class="small-btn study-path-btn">Study Path</button>
+            <button type="button" class="small-btn study-path-btn ${matchClass}" title="Click to view study path">Match: ${matchPct}%</button>
           </div>
           <div class="meta-badges">
             <span class="badge accent">${escapeHtml(String(c.cp))} CP</span>
             <span class="badge">Term: ${escapeHtml(termText)}</span>
-            <span class="badge">Match: ${(Number(c.score) * 100).toFixed(1)}%</span>
             ${taughtBadge}
             ${usedBadge}
             ${c.via_graph ? '<span class="badge graph">Graph prereq</span>' : ""}

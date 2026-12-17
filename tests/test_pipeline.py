@@ -692,3 +692,172 @@ def test_eval_runner_and_faithfulness_checks() -> None:
     )
     assert report["total_questions"] == 16
     assert report["faithfulness_rate"] == 1.0
+
+
+def test_out_of_domain_query_returns_no_study_path() -> None:
+    vector_rows = [
+        {
+            "name": "Programming 1",
+            "cp": 9,
+            "semester": 1,
+            "description": "Functional programming in OCaml.",
+            "term": "winter",
+            "area": "Software Engineering",
+            "chair": "Prof. Dr.-Ing. Holger Hermanns",
+            "score": 0.24,
+            "prerequisites": [],
+        }
+    ]
+
+    class FakeSession:
+        def __enter__(self) -> "FakeSession":
+            return self
+
+        def __exit__(self, *args: object) -> None:
+            return None
+
+        def run(self, query: str, **params: object) -> list[dict]:
+            if "db.index.vector.queryNodes" in query:
+                return vector_rows
+            return []
+
+    fake_driver = MagicMock()
+    fake_driver.session.return_value = FakeSession()
+
+    retriever = GraphRetriever(Settings(), driver=fake_driver)
+    cards, graph = retriever.retrieve_graph(
+        query_embedding=[0.1] * 1536,
+        question="I want to learn French cooking and pastry baking",
+        semester=1,
+        preferred_term="winter",
+        top_k=5,
+    )
+    assert cards == []
+    assert graph.nodes == []
+    assert graph.edges == []
+
+
+def test_ask_clears_courses_and_graph_when_no_matching_course() -> None:
+    from app.models import GraphNode
+
+    fake_cards = [
+        CourseCard(
+            name="Programming 1",
+            cp=9,
+            semester=1,
+            description="Functional programming in OCaml.",
+            term="winter",
+            area="Software Engineering",
+            chair="Prof. Dr.-Ing. Holger Hermanns",
+            score=0.45,
+            prerequisites=[],
+            prereq_chain=["Mathematik für Informatiker 1"],
+        )
+    ]
+    fake_graph = GraphData(
+        nodes=[GraphNode(id="course:Programming 1", label="Programming 1", group="course")],
+        edges=[],
+    )
+
+    class StubRetriever:
+        def health_check(self) -> dict[str, int]:
+            return {"total": 53, "embedded": 53}
+
+        def embed_query(self, text: str) -> list[float]:
+            return [0.1] * 1536
+
+        def retrieve_graph(self, **kwargs: object) -> tuple[list[CourseCard], GraphData]:
+            return fake_cards, fake_graph
+
+        def close(self) -> None:
+            return None
+
+    class OutOfDomainLLM:
+        def generate_answer(self, **kwargs: object) -> str:
+            return (
+                "No matching course was found in the UdS B.Sc. Informatik catalogue. "
+                "Note: Please check LSF and the official Modulhandbuch before enrolling."
+            )
+
+    app.state.settings = Settings(openai_api_key=SecretStr("sk-dummy"))
+    app.state.retriever = StubRetriever()
+    app.state.advisor_llm = OutOfDomainLLM()
+
+    with TestClient(app) as client:
+        res = client.post("/ask", json={"question": "I want to study medieval European history"})
+        assert res.status_code == 200
+        body = res.json()
+        assert body["courses"] == []
+        assert body["graph"]["nodes"] == []
+        assert body["graph"]["edges"] == []
+        assert "No matching course was found" in body["answer"]
+
+
+def test_hacking_query_surfaces_security_courses() -> None:
+    vector_rows = [
+        {
+            "name": "Programming 1",
+            "cp": 9,
+            "semester": 1,
+            "description": "Functional programming in OCaml.",
+            "term": "winter",
+            "area": "Software Engineering",
+            "chair": "Prof. Dr.-Ing. Holger Hermanns",
+            "score": 0.28,
+            "prerequisites": [],
+        }
+    ]
+    area_rows = [
+        {
+            "name": "Security",
+            "cp": 9,
+            "semester": 5,
+            "description": "Description, assessment, development and application of security mechanisms.",
+            "term": "winter",
+            "area": "Security",
+            "chair": "Prof. Dr. Michael Backes",
+            "score": 0.72,
+            "prerequisites": [],
+        },
+        {
+            "name": "Cryptography",
+            "cp": 9,
+            "semester": 5,
+            "description": "Symmetric and asymmetric encryption, digital signatures.",
+            "term": "summer",
+            "area": "Security",
+            "chair": "Prof. Dr. Nico Döttling",
+            "score": 0.72,
+            "prerequisites": [],
+        },
+    ]
+
+    class FakeSession:
+        def __enter__(self) -> "FakeSession":
+            return self
+
+        def __exit__(self, *args: object) -> None:
+            return None
+
+        def run(self, query: str, **params: object) -> list[dict]:
+            if "db.index.vector.queryNodes" in query:
+                return vector_rows
+            if "a.name IN $areas" in query:
+                return area_rows
+            return []
+
+    fake_driver = MagicMock()
+    fake_driver.session.return_value = FakeSession()
+
+    retriever = GraphRetriever(Settings(), driver=fake_driver)
+    cards, graph = retriever.retrieve_graph(
+        query_embedding=[0.1] * 1536,
+        question="i want to learn hacking",
+        semester=None,
+        preferred_term=None,
+        top_k=5,
+    )
+    names = [c.name for c in cards]
+    assert "Security" in names
+    assert "Cryptography" in names
+    assert len(graph.nodes) > 0

@@ -11,7 +11,7 @@ from fastapi.responses import FileResponse, JSONResponse
 
 from app.config import FRONTEND_DIR, Settings, get_settings
 from app.llm import CourseAdvisorLLM
-from app.models import AskRequest, AskResponse, CourseDetailResponse, HealthResponse
+from app.models import AskRequest, AskResponse, CourseDetailResponse, GraphData, HealthResponse
 from app.retrieval import GraphRetriever, UpstreamServiceError, infer_term
 
 
@@ -95,6 +95,20 @@ def health(request: Request) -> JSONResponse:
         return JSONResponse(status_code=503, content=payload.model_dump())
 
 
+def _is_no_match_answer(answer: str) -> bool:
+    """Return True when the LLM indicates no matching Informatik/Math course exists."""
+    low = answer.lower()
+    markers = (
+        "no matching course was found",
+        "no matching courses were found",
+        "no matching course in the uds",
+        "kein passender kurs",
+        "keine passenden kurse",
+        "keinen passenden kurs",
+    )
+    return any(marker in low for marker in markers)
+
+
 @app.post("/ask", response_model=AskResponse)
 def ask(payload: AskRequest, request: Request) -> AskResponse:
     """Embed question, retrieve Neo4j vector+graph candidates, and synthesize grounded advice."""
@@ -129,6 +143,9 @@ def ask(payload: AskRequest, request: Request) -> AskResponse:
             courses=courses,
             language=payload.language,
         )
+        if _is_no_match_answer(answer):
+            courses = []
+            graph = GraphData()
     except UpstreamServiceError as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
 

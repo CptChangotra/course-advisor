@@ -64,6 +64,26 @@ RETURN c.name AS name,
         WHERE x IS NOT NULL] AS prerequisites
 """
 
+AREA_CANDIDATES_CYPHER = """
+MATCH (c:Course)-[:BELONGS_TO]->(a:Area)
+WHERE a.name IN $areas
+OPTIONAL MATCH (c)-[:OFFERED_IN]->(t:Term)
+OPTIONAL MATCH (c)-[:OFFERED_BY]->(h:Chair)
+OPTIONAL MATCH (c)-[r:REQUIRES]->(p:Course)
+RETURN c.name AS name,
+       c.cp AS cp,
+       c.semester AS semester,
+       c.description AS description,
+       coalesce(c.languages_taught, []) AS languages_taught,
+       coalesce(c.languages_used, []) AS languages_used,
+       t.name AS term,
+       a.name AS area,
+       h.name AS chair,
+       0.72 AS score,
+       [x IN collect(DISTINCT CASE WHEN p IS NOT NULL THEN {name: p.name, type: r.type} END)
+        WHERE x IS NOT NULL] AS prerequisites
+"""
+
 PREREQ_CHAIN_CYPHER = """
 UNWIND $names AS course_name
 MATCH path = (c:Course {name: course_name})-[:REQUIRES*1..3]->(p:Course)
@@ -154,6 +174,21 @@ def _is_term_fit(course_term: str | None, preferred_term: str | None) -> bool:
     if preferred_term is None:
         return True
     return course_term is None or course_term == "both" or course_term == preferred_term
+
+
+_SECURITY_HACKING_RE = re.compile(
+    r"\b(?:hack(?:ing|er|ers)?|cyber\s*security|cysec|infosec|pentest(?:ing)?|"
+    r"penetration\s+testing|exploit(?:s|ation)?|vulnerabilit(?:y|ies)|malware|ctf|"
+    r"it-?sicherheit)\b",
+    re.IGNORECASE,
+)
+
+
+def extract_query_areas(question: str) -> set[str]:
+    """Detect colloquial CS/domain terms that map directly to catalogue areas."""
+    if _SECURITY_HACKING_RE.search(question):
+        return {"Security"}
+    return set()
 
 
 def extract_query_languages(question: str) -> set[str]:
@@ -361,6 +396,7 @@ class GraphRetriever:
     ) -> tuple[list[CourseCard], GraphData]:
         """Run hybrid vector + language/keyword + graph retrieval with optional term/semester ranking."""
         query_langs = extract_query_languages(question)
+        query_areas = extract_query_areas(question)
         try:
             with self.driver.session() as session:
                 vector_rows = [
@@ -380,8 +416,21 @@ class GraphRetriever:
                             langs=sorted(query_langs),
                         )
                     ]
+                area_rows: list[dict[str, Any]] = []
+                if query_areas:
+                    area_rows = [
+                        dict(r)
+                        for r in session.run(
+                            AREA_CANDIDATES_CYPHER,
+                            areas=sorted(query_areas),
+                        )
+                    ]
                 all_seed_names = list(
-                    dict.fromkeys([row["name"] for row in vector_rows] + [row["name"] for row in kw_rows])
+                    dict.fromkeys(
+                        [row["name"] for row in vector_rows]
+                        + [row["name"] for row in kw_rows]
+                        + [row["name"] for row in area_rows]
+                    )
                 )
                 chain_rows: list[dict[str, Any]] = []
                 if all_seed_names:
@@ -401,6 +450,10 @@ class GraphRetriever:
         for row in kw_rows:
             if row["name"] not in merged_rows_by_name:
                 merged_rows_by_name[row["name"]] = row
+        for row in area_rows:
+            existing = merged_rows_by_name.get(row["name"])
+            if existing is None or float(row["score"]) > float(existing["score"]):
+                merged_rows_by_name[row["name"]] = row
 
         if not merged_rows_by_name:
             return [], GraphData()
@@ -409,6 +462,13 @@ class GraphRetriever:
         adjusted_scores: dict[str, float] = {}
         raw_top_score = float(vector_rows[0]["score"]) if vector_rows else 0.40
         query_tokens = {w for w in re.findall(r"[a-z0-9]{3,}", question.lower())}
+
+        has_title_overlap = any(
+            bool(query_tokens & set(re.findall(r"[a-z0-9]{3,}", n.lower())))
+            for n in merged_rows_by_name
+        )
+        if not query_langs and not query_areas and not has_title_overlap and raw_top_score < 0.35:
+            return [], GraphData()
 
         for name, row in merged_rows_by_name.items():
             base_score = float(row["score"])
@@ -431,6 +491,10 @@ class GraphRetriever:
                 elif taught_low:
                     # Course explicitly teaches a different programming language (e.g., OCaml when user asked for Java)
                     adj -= 0.08
+
+            # Colloquial CS-domain / area match signal (e.g. "hacking" -> Security)
+            if query_areas and row.get("area") in query_areas:
+                adj += 0.30
 
             # Gentle title token overlap boost
             title_tokens = {w for w in re.findall(r"[a-z0-9]{3,}", name.lower())}
