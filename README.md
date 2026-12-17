@@ -1,6 +1,7 @@
 # UdS Course Advisor
 
-**Don't wanna read the 96-page German module handbook? Well, I turned it into a fun interactive graph + advisor!**
+**Don't wanna read the 96-page German module handbook?  
+Well, I turned it into a fun interactive graph + advisor!**
 
 ![UdS Course Advisor Landing Page](frontend/landing.png)
 
