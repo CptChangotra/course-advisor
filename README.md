@@ -1,6 +1,6 @@
 # UdS Course Advisor
 
-**Don't wanna read the 96-page German module handbook? Well, I turned it into a fun interactive graph + advisor! UdS Course Advisor**
+**Don't wanna read the 96-page German module handbook? Well, I turned it into a fun interactive graph + advisor!**
 
 ![UdS Course Advisor Landing Page](frontend/landing.png)
 
@@ -33,8 +33,8 @@ Requires **Docker**, **Docker Compose**, and an **OpenAI API key** (or Python 3.
 ### 1. Clone the repository
 
 ```bash
-git clone <repo-url>
-cd uds_helper
+git clone https://github.com/CptChangotra/course-advisor.git
+cd course-advisor
 ```
 
 ### 2. Configure `.env`
@@ -95,6 +95,12 @@ flowchart LR
     C1 -->|"[:OFFERED_IN]"| T["(:Term)<br/>winter | summer | both"]
 ```
 
+### Key Technical Decisions
+
+- **Two-pass `MERGE` graph loader (`scripts/load.py`)**: Creates `:Course`, `:Area`, `:Chair`, and `:Term` nodes first, then links `[:REQUIRES]`, `[:BELONGS_TO]`, `[:OFFERED_BY]`, and `[:OFFERED_IN]` edges idempotently.
+- **English-normalized graph descriptions (`data/courses.json`)**: Translates German modules to English for uniform vector indexing while preserving `description_original` in JSON.
+- **Single-file zero-build frontend (`frontend/index.html`)**: Plain HTML/CSS/JS + `vis-network` served directly by FastAPI (`app/main.py`), requiring no Node/npm build step.
+
 
 ## Features
 
@@ -126,19 +132,25 @@ flowchart LR
 | `GET` | `/course/{name}` | Course metadata, direct prereqs, dependent courses, and 1–3 hop study path |
 | `GET` | `/courses` | Sorted list of all 53 loaded B.Sc. Informatik modules |
 
+```bash
+curl -s -X POST http://localhost:8000/ask \
+  -H "Content-Type: application/json" \
+  -d '{"question": "I want to learn systems programming or Rust in winter"}'
+```
+
 ---
 
-## Contributions
+## Project Structure
 
-This project is open source — feel free to fork the repository, open an issue, or submit a pull request against `main`.
-
----
-
-### Key Technical Decisions
-
-- **Two-pass `MERGE` graph loader (`scripts/load.py`)**: Creates `:Course`, `:Area`, `:Chair`, and `:Term` nodes first, then links `[:REQUIRES]`, `[:BELONGS_TO]`, `[:OFFERED_BY]`, and `[:OFFERED_IN]` edges idempotently.
-- **English-normalized graph descriptions (`data/courses.json`)**: Translates German modules to English for uniform vector indexing while preserving `description_original` in JSON.
-- **Single-file zero-build frontend (`frontend/index.html`)**: Plain HTML/CSS/JS + `vis-network` served directly by FastAPI (`app/main.py`), requiring no Node/npm build step.
+```text
+.
+├── app/         # FastAPI backend, Neo4j retrieval, LangChain grounding
+├── scripts/     # PDF extraction, PUA/ligature repair, idempotent Neo4j loader
+├── frontend/    # Zero-build single-page UI + vis-network subgraph explorer
+├── eval/        # 16-question GraphRAG benchmark (questions.yaml, run_eval.py)
+├── tests/       # Pipeline, extraction, retrieval, and API tests
+└── data/        # Extracted courses.json and cached embeddings.json
+```
 
 ---
 
@@ -147,6 +159,8 @@ This project is open source — feel free to fork the repository, open an issue,
 Run the local test suite (data integrity, PDF cleaning, normalization, loader idempotency, retrieval, LangChain grounding, FastAPI endpoints):
 
 ```bash
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt
 .venv/bin/pytest -v tests/test_pipeline.py
 ```
 
@@ -161,6 +175,8 @@ docker compose exec api python -m eval.run_eval --output eval/results.md
 | Overall `hit@5` (15 in-catalogue queries) | 100.0% | 100.0% |
 | Faithfulness (16 queries incl. out-of-catalogue) | — | 100.0% |
 
+While vector search alone already hits the target courses in the top 5, graph traversal adds 1–3 hop `required`/`recommended` prerequisite chains, `Study Path` context, and structured metadata (`Area`, `Chair`, `Term`) that pure semantic similarity misses.
+
 ### Neo4j Browser Showcase Query
 
 Paste this Cypher query into Neo4j Browser (`http://localhost:7474`) to visualize the prerequisite and area graph:
@@ -170,6 +186,12 @@ MATCH p = (c:Course)-[r:REQUIRES|BELONGS_TO]->(target)
 RETURN p
 LIMIT 80;
 ```
+
+---
+
+## Contributions
+
+This project is open source — feel free to fork the repository, open an issue, or submit a pull request against `main`.
 
 ---
 
