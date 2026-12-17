@@ -10,9 +10,19 @@ Ask what you want to learn in English or German, see matching courses with exact
 
 > **Unofficial Portfolio Project.** This application is not affiliated with or endorsed by Saarland University (*Universität des Saarlandes*). Course rules, prerequisites, and term offerings change across semesters — always verify against **LSF** and the official **Modulhandbuch** before enrolling.
 
-
+<table>
+  <tr>
+    <th width="50%">Grounded Recommendation</th>
+    <th width="50%">Matched Courses</th>
+  </tr>
+  <tr>
+    <td width="50%"><img src="frontend/question.png" alt="Grounded Recommendation" width="100%" /></td>
+    <td width="50%"><img src="frontend/list.png" alt="Matched Courses" width="100%" /></td>
+  </tr>
+</table>
 
 ![Interactive Knowledge Subgraph](frontend/graph.png)
+*Interactive Knowledge Subgraph — maximize, zoom, pan, and trace 1–3 hop prerequisites.*
 
 ---
 
